@@ -1,0 +1,12 @@
+
+一个完整的工作流程如下：
+
+0. 解压Azo_inidata.zip压缩包变成文件夹，里面储存了轨迹的初始坐标和速度。
+
+1. Azobenzene_MFSH运行少量的轨迹得到训练集验证集测试集
+
+2. AzoNequIPModel运行训练脚本，得到NequIP深度学习势能面模型，这一步需要第一步的动力学数据
+
+3. AzoLSTMTrainDetail运行LSTM训练脚本，这里默认要用到上面第二部的势能面模型，也需要用到第一步的动力学数据
+
+4. 完成上述训练后运行Azobenzene_DLELS文件夹，得到全部的轨迹结果，并且使用ResulteAnalyze文件夹里的分析程序输出激发态寿命等数据。

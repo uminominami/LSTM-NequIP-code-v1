@@ -1,0 +1,82 @@
+{
+  "_comment1": " model parameters",
+  "model": {
+    "type_map": [
+      "C",
+      "N",
+      "H"
+    ],
+	"descriptor" :{
+	    "type":		"se_e2_a",
+	    "rcut_smth":	0.50,
+	    "rcut":		6.00,
+	    "sel":		[25, 25, 25],
+	    "neuron":		[50, 100, 200],
+	    "type_one_side":	true,
+	    "axis_neuron":	72,
+	    "resnet_dt":	false,
+	    "seed":		1
+	},
+    "fitting_net": {
+      "neuron": [
+        240, 
+        960, 
+        480, 
+        240, 
+        60, 
+        30,
+        10
+      ],
+      "resnet_dt": true,
+      "precision": "float64",
+      "seed": 1,
+      "_comment3": " that's all"
+    },
+    "_comment4": " that's all"
+  },
+
+  "learning_rate": {
+    "type": "exp",
+    "decay_steps": 2000,
+    "start_lr": 0.001,
+    "stop_lr": 3.51e-10,
+    "_comment5": "that's all"
+  },
+
+  "loss": {
+    "type": "ener",
+    "start_pref_e": 0.02,
+    "limit_pref_e": 8,
+    "start_pref_f": 1000,
+    "limit_pref_f": 1,
+    "start_pref_v": 0,
+    "limit_pref_v": 0,
+    "_comment6": " that's all"
+  },
+
+  "training": {
+    "training_data": {
+      "systems": [
+        "../dataS0/tra/"
+      ],
+      "batch_size": "auto",
+      "_comment7": "that's all"
+    },
+    "validation_data": {
+      "systems": [
+        "../dataS0/val/"
+      ],
+      "batch_size": 1,
+      "numb_btch": 3,
+      "_comment8": "that's all"
+    },
+    "numb_steps": 400000,
+    "seed": 10,
+    "disp_file": "lcurve.out",
+    "disp_freq": 500,
+    "save_freq": 80000,
+    "_comment9": "that's all"
+  },
+
+  "_comment10": "that's all"
+}

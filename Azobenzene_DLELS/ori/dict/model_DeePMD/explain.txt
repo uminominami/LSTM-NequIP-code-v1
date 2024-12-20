@@ -1,0 +1,1 @@
+此处用于存放DeePMD模型，命名格式为  graphS0.pb，graphS1.pb

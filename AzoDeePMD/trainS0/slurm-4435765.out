@@ -1,0 +1,931 @@
+2024-10-12 17:09:03.989162: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/python/compat/v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:root:To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, TF_INTRA_OP_PARALLELISM_THREADS, and TF_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+WARNING:root:Environment variable KMP_BLOCKTIME is empty. Use the default value 0
+WARNING:root:Environment variable KMP_AFFINITY is empty. Use the default value granularity=fine,verbose,compact,1,0
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/importlib/__init__.py:169: UserWarning: The NumPy module was reloaded (imported a second time). This can in some cases result in small but subtle issues and is discouraged.
+  _bootstrap._exec(spec, module)
+WARNING:deepmd.train.run_options:Switch to serial execution due to lack of horovod module.
+DEEPMD INFO    Calculate neighbor statistics... (add --skip-neighbor-stat to skip this step)
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/deepmd/utils/batch_size.py:28: is_gpu_available (from tensorflow.python.framework.test_util) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.config.list_physical_devices('GPU')` instead.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/deepmd/utils/batch_size.py:28: is_gpu_available (from tensorflow.python.framework.test_util) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.config.list_physical_devices('GPU')` instead.
+WARNING:deepmd_utils.utils.batch_size:You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+2024-10-12 17:09:13.298915: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:375] MLIR V1 optimization pass is not enabled
+DEEPMD INFO    training data with min nbor dist: 0.861390236814866
+DEEPMD INFO    training data with max nbor size: [12  2 10]
+DEEPMD INFO     _____               _____   __  __  _____           _     _  _   
+DEEPMD INFO    |  __ \             |  __ \ |  \/  ||  __ \         | |   (_)| |  
+DEEPMD INFO    | |  | |  ___   ___ | |__) || \  / || |  | | ______ | | __ _ | |_ 
+DEEPMD INFO    | |  | | / _ \ / _ \|  ___/ | |\/| || |  | ||______|| |/ /| || __|
+DEEPMD INFO    | |__| ||  __/|  __/| |     | |  | || |__| |        |   < | || |_ 
+DEEPMD INFO    |_____/  \___| \___||_|     |_|  |_||_____/         |_|\_\|_| \__|
+DEEPMD INFO    Please read and cite:
+DEEPMD INFO    Wang, Zhang, Han and E, Comput.Phys.Comm. 228, 178-184 (2018)
+DEEPMD INFO    Zeng et al, J. Chem. Phys., 159, 054801 (2023)
+DEEPMD INFO    See https://deepmd.rtfd.io/credits/ for details.
+DEEPMD INFO    installed to:         /usr/local
+DEEPMD INFO    source :              v2.2.11-dirty
+DEEPMD INFO    source brach:         r2
+DEEPMD INFO    source commit:        84ca63c
+DEEPMD INFO    source commit at:     2024-07-03 23:01:07 +0800
+DEEPMD INFO    build float prec:     double
+DEEPMD INFO    build variant:        cpu
+DEEPMD INFO    build with tf inc:    /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/include;/public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/include
+DEEPMD INFO    build with tf lib:    
+DEEPMD INFO    ---Summary of the training---------------------------------------
+DEEPMD INFO    running on:           fb0401
+DEEPMD INFO    computing device:     cpu:0
+DEEPMD INFO    Count of visible GPU: 0
+DEEPMD INFO    num_intra_threads:    0
+DEEPMD INFO    num_inter_threads:    0
+DEEPMD INFO    -----------------------------------------------------------------
+DEEPMD INFO    training without frame parameter
+DEEPMD INFO    data stating... (this step may take long time)
+OMP: Info #155: KMP_AFFINITY: Initial OS proc set respected: 0-3,32-35
+OMP: Info #217: KMP_AFFINITY: decoding x2APIC ids.
+OMP: Info #157: KMP_AFFINITY: 8 available OS procs
+OMP: Info #158: KMP_AFFINITY: Uniform topology
+OMP: Info #288: KMP_AFFINITY: topology layer "LL cache" is equivalent to "socket".
+OMP: Info #192: KMP_AFFINITY: 2 sockets x 4 cores/socket x 1 thread/core (8 total cores)
+OMP: Info #219: KMP_AFFINITY: OS proc to physical thread map:
+OMP: Info #172: KMP_AFFINITY: OS proc 0 maps to socket 0 core 0 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 1 maps to socket 0 core 1 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 2 maps to socket 0 core 2 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 3 maps to socket 0 core 3 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 32 maps to socket 1 core 0 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 33 maps to socket 1 core 1 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 34 maps to socket 1 core 2 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 35 maps to socket 1 core 3 thread 0 
+OMP: Info #255: KMP_AFFINITY: pid 21198 tid 21198 thread 0 bound to OS proc set 0
+DEEPMD INFO    built lr
+DEEPMD INFO    built network
+DEEPMD INFO    built training
+WARNING:root:To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, TF_INTRA_OP_PARALLELISM_THREADS, and TF_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+DEEPMD INFO    initialize model from scratch
+DEEPMD INFO    start training at lr 1.00e-03 (== 1.00e-03), decay_step 2000, decay_rate 0.928382, final lr will be 3.51e-10
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/deepmd/train/trainer.py:1191: py_func (from tensorflow.python.ops.script_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+tf.py_func is deprecated in TF V2. Instead, there are two
+    options available in V2.
+    - tf.py_function takes a python function which manipulates tf eager
+    tensors instead of numpy arrays. It's easy to convert a tf eager tensor to
+    an ndarray (just call tensor.numpy()) but having access to eager tensors
+    means `tf.py_function`s can use accelerators such as GPUs as well as
+    being differentiable using a gradient tape.
+    - tf.numpy_function maintains the semantics of the deprecated tf.py_func
+    (it is not differentiable, and manipulates numpy arrays). It drops the
+    stateful argument making all functions stateful.
+    
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/deepmd/train/trainer.py:1191: py_func (from tensorflow.python.ops.script_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+tf.py_func is deprecated in TF V2. Instead, there are two
+    options available in V2.
+    - tf.py_function takes a python function which manipulates tf eager
+    tensors instead of numpy arrays. It's easy to convert a tf eager tensor to
+    an ndarray (just call tensor.numpy()) but having access to eager tensors
+    means `tf.py_function`s can use accelerators such as GPUs as well as
+    being differentiable using a gradient tape.
+    - tf.numpy_function maintains the semantics of the deprecated tf.py_func
+    (it is not differentiable, and manipulates numpy arrays). It drops the
+    stateful argument making all functions stateful.
+    
+DEEPMD INFO    batch     500 training time 74.16 s, testing time 0.12 s, total wall time 74.95 s
+DEEPMD INFO    batch    1000 training time 73.73 s, testing time 0.12 s, total wall time 74.04 s
+DEEPMD INFO    batch    1500 training time 73.97 s, testing time 0.13 s, total wall time 74.27 s
+DEEPMD INFO    batch    2000 training time 75.11 s, testing time 0.12 s, total wall time 75.40 s
+DEEPMD INFO    batch    2500 training time 74.47 s, testing time 0.13 s, total wall time 74.77 s
+DEEPMD INFO    batch    3000 training time 75.01 s, testing time 0.13 s, total wall time 75.31 s
+DEEPMD INFO    batch    3500 training time 74.53 s, testing time 0.13 s, total wall time 74.83 s
+DEEPMD INFO    batch    4000 training time 74.61 s, testing time 0.14 s, total wall time 74.91 s
+DEEPMD INFO    batch    4500 training time 72.40 s, testing time 0.13 s, total wall time 72.70 s
+DEEPMD INFO    batch    5000 training time 72.37 s, testing time 0.13 s, total wall time 72.66 s
+DEEPMD INFO    batch    5500 training time 72.27 s, testing time 0.13 s, total wall time 72.56 s
+DEEPMD INFO    batch    6000 training time 72.56 s, testing time 0.13 s, total wall time 72.85 s
+DEEPMD INFO    batch    6500 training time 72.39 s, testing time 0.12 s, total wall time 72.68 s
+DEEPMD INFO    batch    7000 training time 73.16 s, testing time 0.12 s, total wall time 73.46 s
+DEEPMD INFO    batch    7500 training time 72.61 s, testing time 0.13 s, total wall time 72.91 s
+DEEPMD INFO    batch    8000 training time 72.58 s, testing time 0.12 s, total wall time 72.87 s
+DEEPMD INFO    batch    8500 training time 72.44 s, testing time 0.12 s, total wall time 72.73 s
+DEEPMD INFO    batch    9000 training time 72.45 s, testing time 0.12 s, total wall time 72.74 s
+DEEPMD INFO    batch    9500 training time 72.34 s, testing time 0.13 s, total wall time 72.64 s
+DEEPMD INFO    batch   10000 training time 72.72 s, testing time 0.13 s, total wall time 73.02 s
+DEEPMD INFO    batch   10500 training time 72.29 s, testing time 0.12 s, total wall time 72.57 s
+DEEPMD INFO    batch   11000 training time 72.21 s, testing time 0.12 s, total wall time 72.49 s
+DEEPMD INFO    batch   11500 training time 74.35 s, testing time 0.12 s, total wall time 74.63 s
+DEEPMD INFO    batch   12000 training time 72.42 s, testing time 0.12 s, total wall time 72.70 s
+DEEPMD INFO    batch   12500 training time 72.51 s, testing time 0.12 s, total wall time 72.80 s
+DEEPMD INFO    batch   13000 training time 72.29 s, testing time 0.13 s, total wall time 72.58 s
+DEEPMD INFO    batch   13500 training time 72.55 s, testing time 0.13 s, total wall time 72.86 s
+DEEPMD INFO    batch   14000 training time 72.36 s, testing time 0.13 s, total wall time 72.65 s
+DEEPMD INFO    batch   14500 training time 72.74 s, testing time 0.13 s, total wall time 73.04 s
+DEEPMD INFO    batch   15000 training time 72.89 s, testing time 0.12 s, total wall time 73.19 s
+DEEPMD INFO    batch   15500 training time 72.72 s, testing time 0.12 s, total wall time 73.01 s
+DEEPMD INFO    batch   16000 training time 72.56 s, testing time 0.14 s, total wall time 72.88 s
+DEEPMD INFO    batch   16500 training time 72.57 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch   17000 training time 72.25 s, testing time 0.12 s, total wall time 72.54 s
+DEEPMD INFO    batch   17500 training time 72.55 s, testing time 0.13 s, total wall time 72.84 s
+DEEPMD INFO    batch   18000 training time 72.63 s, testing time 0.12 s, total wall time 72.92 s
+DEEPMD INFO    batch   18500 training time 73.00 s, testing time 0.13 s, total wall time 73.30 s
+DEEPMD INFO    batch   19000 training time 72.51 s, testing time 0.14 s, total wall time 72.81 s
+DEEPMD INFO    batch   19500 training time 72.22 s, testing time 0.12 s, total wall time 72.52 s
+DEEPMD INFO    batch   20000 training time 72.12 s, testing time 0.13 s, total wall time 72.42 s
+DEEPMD INFO    batch   20500 training time 72.48 s, testing time 0.12 s, total wall time 72.77 s
+DEEPMD INFO    batch   21000 training time 72.92 s, testing time 0.14 s, total wall time 73.24 s
+DEEPMD INFO    batch   21500 training time 72.59 s, testing time 0.15 s, total wall time 72.90 s
+DEEPMD INFO    batch   22000 training time 72.16 s, testing time 0.14 s, total wall time 72.47 s
+DEEPMD INFO    batch   22500 training time 72.75 s, testing time 0.12 s, total wall time 73.04 s
+DEEPMD INFO    batch   23000 training time 72.87 s, testing time 0.12 s, total wall time 73.16 s
+DEEPMD INFO    batch   23500 training time 72.95 s, testing time 0.13 s, total wall time 73.25 s
+DEEPMD INFO    batch   24000 training time 72.92 s, testing time 0.12 s, total wall time 73.21 s
+DEEPMD INFO    batch   24500 training time 72.51 s, testing time 0.12 s, total wall time 72.80 s
+DEEPMD INFO    batch   25000 training time 72.43 s, testing time 0.13 s, total wall time 72.73 s
+DEEPMD INFO    batch   25500 training time 72.62 s, testing time 0.13 s, total wall time 72.92 s
+DEEPMD INFO    batch   26000 training time 72.30 s, testing time 0.12 s, total wall time 72.58 s
+DEEPMD INFO    batch   26500 training time 72.70 s, testing time 0.13 s, total wall time 73.00 s
+DEEPMD INFO    batch   27000 training time 72.44 s, testing time 0.12 s, total wall time 72.73 s
+DEEPMD INFO    batch   27500 training time 72.87 s, testing time 0.14 s, total wall time 73.18 s
+DEEPMD INFO    batch   28000 training time 72.56 s, testing time 0.13 s, total wall time 72.85 s
+DEEPMD INFO    batch   28500 training time 72.94 s, testing time 0.13 s, total wall time 73.23 s
+DEEPMD INFO    batch   29000 training time 72.64 s, testing time 0.12 s, total wall time 72.93 s
+DEEPMD INFO    batch   29500 training time 72.45 s, testing time 0.13 s, total wall time 72.74 s
+DEEPMD INFO    batch   30000 training time 72.85 s, testing time 0.13 s, total wall time 73.14 s
+DEEPMD INFO    batch   30500 training time 72.81 s, testing time 0.12 s, total wall time 73.10 s
+DEEPMD INFO    batch   31000 training time 72.70 s, testing time 0.12 s, total wall time 72.99 s
+DEEPMD INFO    batch   31500 training time 72.99 s, testing time 0.12 s, total wall time 73.28 s
+DEEPMD INFO    batch   32000 training time 72.65 s, testing time 0.13 s, total wall time 72.95 s
+DEEPMD INFO    batch   32500 training time 72.36 s, testing time 0.13 s, total wall time 72.65 s
+DEEPMD INFO    batch   33000 training time 72.53 s, testing time 0.13 s, total wall time 72.83 s
+DEEPMD INFO    batch   33500 training time 72.29 s, testing time 0.13 s, total wall time 72.59 s
+DEEPMD INFO    batch   34000 training time 72.42 s, testing time 0.13 s, total wall time 72.71 s
+DEEPMD INFO    batch   34500 training time 72.45 s, testing time 0.13 s, total wall time 72.75 s
+DEEPMD INFO    batch   35000 training time 72.39 s, testing time 0.13 s, total wall time 72.70 s
+DEEPMD INFO    batch   35500 training time 72.46 s, testing time 0.13 s, total wall time 72.75 s
+DEEPMD INFO    batch   36000 training time 72.18 s, testing time 0.13 s, total wall time 72.48 s
+DEEPMD INFO    batch   36500 training time 72.29 s, testing time 0.13 s, total wall time 72.58 s
+DEEPMD INFO    batch   37000 training time 71.95 s, testing time 0.12 s, total wall time 72.25 s
+DEEPMD INFO    batch   37500 training time 72.04 s, testing time 0.13 s, total wall time 72.35 s
+DEEPMD INFO    batch   38000 training time 72.46 s, testing time 0.13 s, total wall time 72.76 s
+DEEPMD INFO    batch   38500 training time 72.28 s, testing time 0.13 s, total wall time 72.57 s
+DEEPMD INFO    batch   39000 training time 72.40 s, testing time 0.13 s, total wall time 72.70 s
+DEEPMD INFO    batch   39500 training time 72.10 s, testing time 0.13 s, total wall time 72.40 s
+DEEPMD INFO    batch   40000 training time 72.08 s, testing time 0.13 s, total wall time 72.38 s
+DEEPMD INFO    batch   40500 training time 72.10 s, testing time 0.13 s, total wall time 72.40 s
+DEEPMD INFO    batch   41000 training time 72.44 s, testing time 0.12 s, total wall time 72.73 s
+DEEPMD INFO    batch   41500 training time 72.16 s, testing time 0.15 s, total wall time 72.48 s
+DEEPMD INFO    batch   42000 training time 72.51 s, testing time 0.13 s, total wall time 72.81 s
+DEEPMD INFO    batch   42500 training time 72.71 s, testing time 0.13 s, total wall time 73.00 s
+DEEPMD INFO    batch   43000 training time 72.46 s, testing time 0.12 s, total wall time 72.75 s
+DEEPMD INFO    batch   43500 training time 72.32 s, testing time 0.12 s, total wall time 72.61 s
+DEEPMD INFO    batch   44000 training time 72.46 s, testing time 0.12 s, total wall time 72.75 s
+DEEPMD INFO    batch   44500 training time 72.96 s, testing time 0.12 s, total wall time 73.25 s
+DEEPMD INFO    batch   45000 training time 72.56 s, testing time 0.13 s, total wall time 72.85 s
+DEEPMD INFO    batch   45500 training time 72.77 s, testing time 0.12 s, total wall time 73.05 s
+DEEPMD INFO    batch   46000 training time 72.50 s, testing time 0.12 s, total wall time 72.79 s
+DEEPMD INFO    batch   46500 training time 72.57 s, testing time 0.13 s, total wall time 72.86 s
+DEEPMD INFO    batch   47000 training time 72.64 s, testing time 0.13 s, total wall time 72.93 s
+DEEPMD INFO    batch   47500 training time 72.74 s, testing time 0.13 s, total wall time 73.04 s
+DEEPMD INFO    batch   48000 training time 72.75 s, testing time 0.13 s, total wall time 73.04 s
+DEEPMD INFO    batch   48500 training time 72.65 s, testing time 0.12 s, total wall time 72.93 s
+DEEPMD INFO    batch   49000 training time 72.27 s, testing time 0.13 s, total wall time 72.56 s
+DEEPMD INFO    batch   49500 training time 72.06 s, testing time 0.13 s, total wall time 72.35 s
+DEEPMD INFO    batch   50000 training time 72.17 s, testing time 0.13 s, total wall time 72.47 s
+DEEPMD INFO    batch   50500 training time 72.46 s, testing time 0.13 s, total wall time 72.75 s
+DEEPMD INFO    batch   51000 training time 72.39 s, testing time 0.12 s, total wall time 72.68 s
+DEEPMD INFO    batch   51500 training time 72.42 s, testing time 0.12 s, total wall time 72.71 s
+DEEPMD INFO    batch   52000 training time 72.61 s, testing time 0.12 s, total wall time 72.89 s
+DEEPMD INFO    batch   52500 training time 72.54 s, testing time 0.13 s, total wall time 72.83 s
+DEEPMD INFO    batch   53000 training time 72.75 s, testing time 0.12 s, total wall time 73.04 s
+DEEPMD INFO    batch   53500 training time 72.71 s, testing time 0.13 s, total wall time 73.01 s
+DEEPMD INFO    batch   54000 training time 72.36 s, testing time 0.13 s, total wall time 72.66 s
+DEEPMD INFO    batch   54500 training time 72.47 s, testing time 0.14 s, total wall time 72.77 s
+DEEPMD INFO    batch   55000 training time 72.36 s, testing time 0.13 s, total wall time 72.66 s
+DEEPMD INFO    batch   55500 training time 72.69 s, testing time 0.13 s, total wall time 72.99 s
+DEEPMD INFO    batch   56000 training time 72.50 s, testing time 0.14 s, total wall time 72.81 s
+DEEPMD INFO    batch   56500 training time 72.06 s, testing time 0.12 s, total wall time 72.36 s
+DEEPMD INFO    batch   57000 training time 71.97 s, testing time 0.13 s, total wall time 72.27 s
+DEEPMD INFO    batch   57500 training time 72.27 s, testing time 0.12 s, total wall time 72.55 s
+DEEPMD INFO    batch   58000 training time 71.69 s, testing time 0.14 s, total wall time 71.99 s
+DEEPMD INFO    batch   58500 training time 72.40 s, testing time 0.13 s, total wall time 72.70 s
+DEEPMD INFO    batch   59000 training time 72.65 s, testing time 0.13 s, total wall time 72.94 s
+DEEPMD INFO    batch   59500 training time 72.25 s, testing time 0.13 s, total wall time 72.54 s
+DEEPMD INFO    batch   60000 training time 72.40 s, testing time 0.14 s, total wall time 72.70 s
+DEEPMD INFO    batch   60500 training time 72.21 s, testing time 0.13 s, total wall time 72.51 s
+DEEPMD INFO    batch   61000 training time 72.07 s, testing time 0.13 s, total wall time 72.37 s
+DEEPMD INFO    batch   61500 training time 72.26 s, testing time 0.13 s, total wall time 72.56 s
+DEEPMD INFO    batch   62000 training time 72.75 s, testing time 0.13 s, total wall time 73.05 s
+DEEPMD INFO    batch   62500 training time 72.98 s, testing time 0.13 s, total wall time 73.28 s
+DEEPMD INFO    batch   63000 training time 72.98 s, testing time 0.14 s, total wall time 73.31 s
+DEEPMD INFO    batch   63500 training time 73.26 s, testing time 0.13 s, total wall time 73.56 s
+DEEPMD INFO    batch   64000 training time 72.99 s, testing time 0.12 s, total wall time 73.28 s
+DEEPMD INFO    batch   64500 training time 72.58 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch   65000 training time 72.65 s, testing time 0.12 s, total wall time 72.94 s
+DEEPMD INFO    batch   65500 training time 72.81 s, testing time 0.12 s, total wall time 73.10 s
+DEEPMD INFO    batch   66000 training time 72.77 s, testing time 0.13 s, total wall time 73.07 s
+DEEPMD INFO    batch   66500 training time 72.60 s, testing time 0.13 s, total wall time 72.89 s
+DEEPMD INFO    batch   67000 training time 73.02 s, testing time 0.12 s, total wall time 73.31 s
+DEEPMD INFO    batch   67500 training time 72.92 s, testing time 0.13 s, total wall time 73.22 s
+DEEPMD INFO    batch   68000 training time 72.81 s, testing time 0.12 s, total wall time 73.10 s
+DEEPMD INFO    batch   68500 training time 72.78 s, testing time 0.12 s, total wall time 73.06 s
+DEEPMD INFO    batch   69000 training time 72.59 s, testing time 0.12 s, total wall time 72.88 s
+DEEPMD INFO    batch   69500 training time 72.49 s, testing time 0.13 s, total wall time 72.78 s
+DEEPMD INFO    batch   70000 training time 72.73 s, testing time 0.13 s, total wall time 73.03 s
+DEEPMD INFO    batch   70500 training time 72.05 s, testing time 0.13 s, total wall time 72.34 s
+DEEPMD INFO    batch   71000 training time 72.71 s, testing time 0.13 s, total wall time 73.00 s
+DEEPMD INFO    batch   71500 training time 72.10 s, testing time 0.12 s, total wall time 72.39 s
+DEEPMD INFO    batch   72000 training time 72.57 s, testing time 0.12 s, total wall time 72.86 s
+DEEPMD INFO    batch   72500 training time 72.54 s, testing time 0.13 s, total wall time 72.85 s
+DEEPMD INFO    batch   73000 training time 72.90 s, testing time 0.13 s, total wall time 73.21 s
+DEEPMD INFO    batch   73500 training time 72.82 s, testing time 0.12 s, total wall time 73.11 s
+DEEPMD INFO    batch   74000 training time 72.72 s, testing time 0.13 s, total wall time 73.03 s
+DEEPMD INFO    batch   74500 training time 72.94 s, testing time 0.13 s, total wall time 73.24 s
+DEEPMD INFO    batch   75000 training time 72.45 s, testing time 0.13 s, total wall time 72.74 s
+DEEPMD INFO    batch   75500 training time 72.17 s, testing time 0.13 s, total wall time 72.46 s
+DEEPMD INFO    batch   76000 training time 72.45 s, testing time 0.13 s, total wall time 72.76 s
+DEEPMD INFO    batch   76500 training time 72.63 s, testing time 0.13 s, total wall time 72.92 s
+DEEPMD INFO    batch   77000 training time 72.58 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch   77500 training time 72.72 s, testing time 0.13 s, total wall time 73.02 s
+DEEPMD INFO    batch   78000 training time 72.62 s, testing time 0.13 s, total wall time 72.91 s
+DEEPMD INFO    batch   78500 training time 72.72 s, testing time 0.13 s, total wall time 73.03 s
+DEEPMD INFO    batch   79000 training time 72.25 s, testing time 0.13 s, total wall time 72.55 s
+DEEPMD INFO    batch   79500 training time 72.79 s, testing time 0.13 s, total wall time 73.08 s
+DEEPMD INFO    batch   80000 training time 72.36 s, testing time 0.13 s, total wall time 72.66 s
+DEEPMD INFO    saved checkpoint model.ckpt
+DEEPMD INFO    batch   80500 training time 72.30 s, testing time 0.13 s, total wall time 73.20 s
+DEEPMD INFO    batch   81000 training time 72.33 s, testing time 0.12 s, total wall time 72.62 s
+DEEPMD INFO    batch   81500 training time 72.55 s, testing time 0.13 s, total wall time 72.86 s
+DEEPMD INFO    batch   82000 training time 72.27 s, testing time 0.13 s, total wall time 72.56 s
+DEEPMD INFO    batch   82500 training time 72.63 s, testing time 0.13 s, total wall time 72.92 s
+DEEPMD INFO    batch   83000 training time 72.78 s, testing time 0.13 s, total wall time 73.09 s
+DEEPMD INFO    batch   83500 training time 73.09 s, testing time 0.12 s, total wall time 73.38 s
+DEEPMD INFO    batch   84000 training time 72.94 s, testing time 0.13 s, total wall time 73.24 s
+DEEPMD INFO    batch   84500 training time 72.99 s, testing time 0.12 s, total wall time 73.28 s
+DEEPMD INFO    batch   85000 training time 73.09 s, testing time 0.13 s, total wall time 73.39 s
+DEEPMD INFO    batch   85500 training time 72.41 s, testing time 0.13 s, total wall time 72.71 s
+DEEPMD INFO    batch   86000 training time 72.65 s, testing time 0.13 s, total wall time 72.94 s
+DEEPMD INFO    batch   86500 training time 72.68 s, testing time 0.12 s, total wall time 72.97 s
+DEEPMD INFO    batch   87000 training time 72.63 s, testing time 0.12 s, total wall time 72.92 s
+DEEPMD INFO    batch   87500 training time 72.75 s, testing time 0.14 s, total wall time 73.05 s
+DEEPMD INFO    batch   88000 training time 72.41 s, testing time 0.11 s, total wall time 72.69 s
+DEEPMD INFO    batch   88500 training time 72.35 s, testing time 0.13 s, total wall time 72.64 s
+DEEPMD INFO    batch   89000 training time 72.51 s, testing time 0.14 s, total wall time 72.81 s
+DEEPMD INFO    batch   89500 training time 72.92 s, testing time 0.13 s, total wall time 73.22 s
+DEEPMD INFO    batch   90000 training time 72.74 s, testing time 0.13 s, total wall time 73.04 s
+DEEPMD INFO    batch   90500 training time 72.34 s, testing time 0.13 s, total wall time 72.63 s
+DEEPMD INFO    batch   91000 training time 72.75 s, testing time 0.13 s, total wall time 73.06 s
+DEEPMD INFO    batch   91500 training time 72.43 s, testing time 0.12 s, total wall time 72.73 s
+DEEPMD INFO    batch   92000 training time 72.38 s, testing time 0.12 s, total wall time 72.67 s
+DEEPMD INFO    batch   92500 training time 72.94 s, testing time 0.13 s, total wall time 73.23 s
+DEEPMD INFO    batch   93000 training time 72.37 s, testing time 0.12 s, total wall time 72.66 s
+DEEPMD INFO    batch   93500 training time 72.59 s, testing time 0.12 s, total wall time 72.88 s
+DEEPMD INFO    batch   94000 training time 72.02 s, testing time 0.14 s, total wall time 72.32 s
+DEEPMD INFO    batch   94500 training time 72.87 s, testing time 0.12 s, total wall time 73.16 s
+DEEPMD INFO    batch   95000 training time 72.75 s, testing time 0.14 s, total wall time 73.06 s
+DEEPMD INFO    batch   95500 training time 72.78 s, testing time 0.13 s, total wall time 73.10 s
+DEEPMD INFO    batch   96000 training time 72.58 s, testing time 0.12 s, total wall time 72.87 s
+DEEPMD INFO    batch   96500 training time 72.94 s, testing time 0.13 s, total wall time 73.24 s
+DEEPMD INFO    batch   97000 training time 72.97 s, testing time 0.12 s, total wall time 73.26 s
+DEEPMD INFO    batch   97500 training time 72.69 s, testing time 0.12 s, total wall time 72.98 s
+DEEPMD INFO    batch   98000 training time 72.19 s, testing time 0.13 s, total wall time 72.48 s
+DEEPMD INFO    batch   98500 training time 72.73 s, testing time 0.14 s, total wall time 73.04 s
+DEEPMD INFO    batch   99000 training time 72.21 s, testing time 0.13 s, total wall time 72.51 s
+DEEPMD INFO    batch   99500 training time 72.22 s, testing time 0.12 s, total wall time 72.51 s
+DEEPMD INFO    batch  100000 training time 72.42 s, testing time 0.13 s, total wall time 72.72 s
+DEEPMD INFO    batch  100500 training time 72.22 s, testing time 0.13 s, total wall time 72.52 s
+DEEPMD INFO    batch  101000 training time 72.37 s, testing time 0.12 s, total wall time 72.66 s
+DEEPMD INFO    batch  101500 training time 72.60 s, testing time 0.12 s, total wall time 72.89 s
+DEEPMD INFO    batch  102000 training time 72.51 s, testing time 0.13 s, total wall time 72.82 s
+DEEPMD INFO    batch  102500 training time 72.38 s, testing time 0.13 s, total wall time 72.68 s
+DEEPMD INFO    batch  103000 training time 72.80 s, testing time 0.12 s, total wall time 73.09 s
+DEEPMD INFO    batch  103500 training time 72.66 s, testing time 0.13 s, total wall time 72.95 s
+DEEPMD INFO    batch  104000 training time 72.81 s, testing time 0.13 s, total wall time 73.11 s
+DEEPMD INFO    batch  104500 training time 72.73 s, testing time 0.13 s, total wall time 73.03 s
+DEEPMD INFO    batch  105000 training time 72.89 s, testing time 0.14 s, total wall time 73.19 s
+DEEPMD INFO    batch  105500 training time 73.15 s, testing time 0.12 s, total wall time 73.45 s
+DEEPMD INFO    batch  106000 training time 72.28 s, testing time 0.13 s, total wall time 72.58 s
+DEEPMD INFO    batch  106500 training time 72.34 s, testing time 0.12 s, total wall time 72.62 s
+DEEPMD INFO    batch  107000 training time 72.66 s, testing time 0.13 s, total wall time 72.95 s
+DEEPMD INFO    batch  107500 training time 72.36 s, testing time 0.12 s, total wall time 72.65 s
+DEEPMD INFO    batch  108000 training time 72.79 s, testing time 0.13 s, total wall time 73.09 s
+DEEPMD INFO    batch  108500 training time 72.29 s, testing time 0.13 s, total wall time 72.57 s
+DEEPMD INFO    batch  109000 training time 72.49 s, testing time 0.13 s, total wall time 72.79 s
+DEEPMD INFO    batch  109500 training time 72.32 s, testing time 0.14 s, total wall time 72.62 s
+DEEPMD INFO    batch  110000 training time 72.84 s, testing time 0.13 s, total wall time 73.13 s
+DEEPMD INFO    batch  110500 training time 72.03 s, testing time 0.13 s, total wall time 72.32 s
+DEEPMD INFO    batch  111000 training time 72.52 s, testing time 0.12 s, total wall time 72.81 s
+DEEPMD INFO    batch  111500 training time 72.75 s, testing time 0.12 s, total wall time 73.04 s
+DEEPMD INFO    batch  112000 training time 72.59 s, testing time 0.12 s, total wall time 72.88 s
+DEEPMD INFO    batch  112500 training time 72.44 s, testing time 0.14 s, total wall time 72.74 s
+DEEPMD INFO    batch  113000 training time 72.39 s, testing time 0.13 s, total wall time 72.69 s
+DEEPMD INFO    batch  113500 training time 72.59 s, testing time 0.14 s, total wall time 72.90 s
+DEEPMD INFO    batch  114000 training time 72.75 s, testing time 0.12 s, total wall time 73.05 s
+DEEPMD INFO    batch  114500 training time 72.30 s, testing time 0.12 s, total wall time 72.59 s
+DEEPMD INFO    batch  115000 training time 72.46 s, testing time 0.13 s, total wall time 72.76 s
+DEEPMD INFO    batch  115500 training time 72.04 s, testing time 0.14 s, total wall time 72.36 s
+DEEPMD INFO    batch  116000 training time 72.37 s, testing time 0.13 s, total wall time 72.67 s
+DEEPMD INFO    batch  116500 training time 72.31 s, testing time 0.12 s, total wall time 72.60 s
+DEEPMD INFO    batch  117000 training time 72.58 s, testing time 0.12 s, total wall time 72.88 s
+DEEPMD INFO    batch  117500 training time 72.50 s, testing time 0.13 s, total wall time 72.80 s
+DEEPMD INFO    batch  118000 training time 72.16 s, testing time 0.13 s, total wall time 72.46 s
+DEEPMD INFO    batch  118500 training time 72.69 s, testing time 0.13 s, total wall time 72.98 s
+DEEPMD INFO    batch  119000 training time 72.20 s, testing time 0.13 s, total wall time 72.51 s
+DEEPMD INFO    batch  119500 training time 72.42 s, testing time 0.12 s, total wall time 72.72 s
+DEEPMD INFO    batch  120000 training time 72.64 s, testing time 0.12 s, total wall time 72.93 s
+DEEPMD INFO    batch  120500 training time 72.53 s, testing time 0.12 s, total wall time 72.82 s
+DEEPMD INFO    batch  121000 training time 72.18 s, testing time 0.13 s, total wall time 72.48 s
+DEEPMD INFO    batch  121500 training time 72.34 s, testing time 0.13 s, total wall time 72.64 s
+DEEPMD INFO    batch  122000 training time 72.50 s, testing time 0.13 s, total wall time 72.82 s
+DEEPMD INFO    batch  122500 training time 72.55 s, testing time 0.12 s, total wall time 72.84 s
+DEEPMD INFO    batch  123000 training time 72.57 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch  123500 training time 72.76 s, testing time 0.12 s, total wall time 73.05 s
+DEEPMD INFO    batch  124000 training time 72.90 s, testing time 0.13 s, total wall time 73.20 s
+DEEPMD INFO    batch  124500 training time 72.48 s, testing time 0.13 s, total wall time 72.77 s
+DEEPMD INFO    batch  125000 training time 72.42 s, testing time 0.13 s, total wall time 72.72 s
+DEEPMD INFO    batch  125500 training time 72.82 s, testing time 0.12 s, total wall time 73.12 s
+DEEPMD INFO    batch  126000 training time 71.90 s, testing time 0.13 s, total wall time 72.20 s
+DEEPMD INFO    batch  126500 training time 72.19 s, testing time 0.13 s, total wall time 72.49 s
+DEEPMD INFO    batch  127000 training time 72.76 s, testing time 0.14 s, total wall time 73.07 s
+DEEPMD INFO    batch  127500 training time 72.71 s, testing time 0.12 s, total wall time 73.00 s
+DEEPMD INFO    batch  128000 training time 72.68 s, testing time 0.14 s, total wall time 72.99 s
+DEEPMD INFO    batch  128500 training time 72.68 s, testing time 0.12 s, total wall time 72.96 s
+DEEPMD INFO    batch  129000 training time 72.54 s, testing time 0.14 s, total wall time 72.84 s
+DEEPMD INFO    batch  129500 training time 72.61 s, testing time 0.15 s, total wall time 72.93 s
+DEEPMD INFO    batch  130000 training time 72.11 s, testing time 0.14 s, total wall time 72.41 s
+DEEPMD INFO    batch  130500 training time 72.98 s, testing time 0.13 s, total wall time 73.31 s
+DEEPMD INFO    batch  131000 training time 74.08 s, testing time 0.13 s, total wall time 74.39 s
+DEEPMD INFO    batch  131500 training time 74.26 s, testing time 0.13 s, total wall time 74.56 s
+DEEPMD INFO    batch  132000 training time 74.09 s, testing time 0.13 s, total wall time 74.40 s
+DEEPMD INFO    batch  132500 training time 73.93 s, testing time 0.12 s, total wall time 74.22 s
+DEEPMD INFO    batch  133000 training time 73.44 s, testing time 0.13 s, total wall time 73.75 s
+DEEPMD INFO    batch  133500 training time 74.02 s, testing time 0.13 s, total wall time 74.32 s
+DEEPMD INFO    batch  134000 training time 74.64 s, testing time 0.13 s, total wall time 74.93 s
+DEEPMD INFO    batch  134500 training time 74.27 s, testing time 0.14 s, total wall time 74.58 s
+DEEPMD INFO    batch  135000 training time 74.14 s, testing time 0.13 s, total wall time 74.44 s
+DEEPMD INFO    batch  135500 training time 73.93 s, testing time 0.13 s, total wall time 74.23 s
+DEEPMD INFO    batch  136000 training time 74.43 s, testing time 0.13 s, total wall time 74.74 s
+DEEPMD INFO    batch  136500 training time 74.48 s, testing time 0.14 s, total wall time 74.80 s
+DEEPMD INFO    batch  137000 training time 74.46 s, testing time 0.12 s, total wall time 74.75 s
+DEEPMD INFO    batch  137500 training time 75.54 s, testing time 0.13 s, total wall time 75.86 s
+DEEPMD INFO    batch  138000 training time 74.07 s, testing time 0.13 s, total wall time 74.37 s
+DEEPMD INFO    batch  138500 training time 74.03 s, testing time 0.13 s, total wall time 74.34 s
+DEEPMD INFO    batch  139000 training time 73.94 s, testing time 0.13 s, total wall time 74.24 s
+DEEPMD INFO    batch  139500 training time 73.65 s, testing time 0.13 s, total wall time 73.95 s
+DEEPMD INFO    batch  140000 training time 74.24 s, testing time 0.13 s, total wall time 74.54 s
+DEEPMD INFO    batch  140500 training time 73.24 s, testing time 0.13 s, total wall time 73.56 s
+DEEPMD INFO    batch  141000 training time 74.11 s, testing time 0.13 s, total wall time 74.41 s
+DEEPMD INFO    batch  141500 training time 74.61 s, testing time 0.13 s, total wall time 74.91 s
+DEEPMD INFO    batch  142000 training time 74.27 s, testing time 0.12 s, total wall time 74.57 s
+DEEPMD INFO    batch  142500 training time 74.27 s, testing time 0.13 s, total wall time 74.57 s
+DEEPMD INFO    batch  143000 training time 74.15 s, testing time 0.13 s, total wall time 74.44 s
+DEEPMD INFO    batch  143500 training time 74.48 s, testing time 0.13 s, total wall time 74.78 s
+DEEPMD INFO    batch  144000 training time 74.65 s, testing time 0.13 s, total wall time 74.95 s
+DEEPMD INFO    batch  144500 training time 74.90 s, testing time 0.13 s, total wall time 75.20 s
+DEEPMD INFO    batch  145000 training time 74.38 s, testing time 0.13 s, total wall time 74.69 s
+DEEPMD INFO    batch  145500 training time 73.83 s, testing time 0.12 s, total wall time 74.12 s
+DEEPMD INFO    batch  146000 training time 74.53 s, testing time 0.13 s, total wall time 74.83 s
+DEEPMD INFO    batch  146500 training time 74.83 s, testing time 0.13 s, total wall time 75.14 s
+DEEPMD INFO    batch  147000 training time 75.06 s, testing time 0.14 s, total wall time 75.37 s
+DEEPMD INFO    batch  147500 training time 74.82 s, testing time 0.13 s, total wall time 75.12 s
+DEEPMD INFO    batch  148000 training time 75.39 s, testing time 0.13 s, total wall time 75.70 s
+DEEPMD INFO    batch  148500 training time 74.99 s, testing time 0.14 s, total wall time 75.31 s
+DEEPMD INFO    batch  149000 training time 74.58 s, testing time 0.13 s, total wall time 74.88 s
+DEEPMD INFO    batch  149500 training time 74.88 s, testing time 0.13 s, total wall time 75.18 s
+DEEPMD INFO    batch  150000 training time 74.42 s, testing time 0.13 s, total wall time 74.72 s
+DEEPMD INFO    batch  150500 training time 74.56 s, testing time 0.13 s, total wall time 74.85 s
+DEEPMD INFO    batch  151000 training time 74.52 s, testing time 0.13 s, total wall time 74.82 s
+DEEPMD INFO    batch  151500 training time 74.77 s, testing time 0.13 s, total wall time 75.06 s
+DEEPMD INFO    batch  152000 training time 74.84 s, testing time 0.12 s, total wall time 75.13 s
+DEEPMD INFO    batch  152500 training time 73.77 s, testing time 0.13 s, total wall time 74.06 s
+DEEPMD INFO    batch  153000 training time 75.39 s, testing time 0.12 s, total wall time 75.68 s
+DEEPMD INFO    batch  153500 training time 75.31 s, testing time 0.13 s, total wall time 75.61 s
+DEEPMD INFO    batch  154000 training time 75.66 s, testing time 0.14 s, total wall time 75.97 s
+DEEPMD INFO    batch  154500 training time 76.79 s, testing time 0.15 s, total wall time 77.11 s
+DEEPMD INFO    batch  155000 training time 75.41 s, testing time 0.13 s, total wall time 75.72 s
+DEEPMD INFO    batch  155500 training time 76.97 s, testing time 0.13 s, total wall time 77.27 s
+DEEPMD INFO    batch  156000 training time 76.64 s, testing time 0.13 s, total wall time 76.95 s
+DEEPMD INFO    batch  156500 training time 76.56 s, testing time 0.12 s, total wall time 76.85 s
+DEEPMD INFO    batch  157000 training time 76.46 s, testing time 0.13 s, total wall time 76.77 s
+DEEPMD INFO    batch  157500 training time 76.36 s, testing time 0.12 s, total wall time 76.66 s
+DEEPMD INFO    batch  158000 training time 76.57 s, testing time 0.13 s, total wall time 76.88 s
+DEEPMD INFO    batch  158500 training time 75.85 s, testing time 0.13 s, total wall time 76.15 s
+DEEPMD INFO    batch  159000 training time 75.86 s, testing time 0.13 s, total wall time 76.15 s
+DEEPMD INFO    batch  159500 training time 75.78 s, testing time 0.13 s, total wall time 76.07 s
+DEEPMD INFO    batch  160000 training time 76.32 s, testing time 0.13 s, total wall time 76.62 s
+DEEPMD INFO    saved checkpoint model.ckpt
+DEEPMD INFO    batch  160500 training time 76.06 s, testing time 0.13 s, total wall time 76.89 s
+DEEPMD INFO    batch  161000 training time 75.89 s, testing time 0.12 s, total wall time 76.18 s
+DEEPMD INFO    batch  161500 training time 76.89 s, testing time 0.12 s, total wall time 77.19 s
+DEEPMD INFO    batch  162000 training time 77.26 s, testing time 0.13 s, total wall time 77.56 s
+DEEPMD INFO    batch  162500 training time 76.41 s, testing time 0.13 s, total wall time 76.71 s
+DEEPMD INFO    batch  163000 training time 76.67 s, testing time 0.14 s, total wall time 76.98 s
+DEEPMD INFO    batch  163500 training time 77.34 s, testing time 0.13 s, total wall time 77.64 s
+DEEPMD INFO    batch  164000 training time 76.55 s, testing time 0.12 s, total wall time 76.85 s
+DEEPMD INFO    batch  164500 training time 76.58 s, testing time 0.13 s, total wall time 76.88 s
+DEEPMD INFO    batch  165000 training time 75.92 s, testing time 0.13 s, total wall time 76.22 s
+DEEPMD INFO    batch  165500 training time 75.36 s, testing time 0.13 s, total wall time 75.65 s
+DEEPMD INFO    batch  166000 training time 74.94 s, testing time 0.14 s, total wall time 75.25 s
+DEEPMD INFO    batch  166500 training time 74.25 s, testing time 0.13 s, total wall time 74.55 s
+DEEPMD INFO    batch  167000 training time 75.69 s, testing time 0.13 s, total wall time 75.99 s
+DEEPMD INFO    batch  167500 training time 75.02 s, testing time 0.12 s, total wall time 75.31 s
+DEEPMD INFO    batch  168000 training time 75.20 s, testing time 0.12 s, total wall time 75.50 s
+DEEPMD INFO    batch  168500 training time 75.00 s, testing time 0.13 s, total wall time 75.30 s
+DEEPMD INFO    batch  169000 training time 75.79 s, testing time 0.13 s, total wall time 76.09 s
+DEEPMD INFO    batch  169500 training time 74.86 s, testing time 0.13 s, total wall time 75.16 s
+DEEPMD INFO    batch  170000 training time 75.45 s, testing time 0.13 s, total wall time 75.75 s
+DEEPMD INFO    batch  170500 training time 75.64 s, testing time 0.13 s, total wall time 75.94 s
+DEEPMD INFO    batch  171000 training time 75.56 s, testing time 0.14 s, total wall time 75.87 s
+DEEPMD INFO    batch  171500 training time 76.05 s, testing time 0.14 s, total wall time 76.36 s
+DEEPMD INFO    batch  172000 training time 75.56 s, testing time 0.14 s, total wall time 75.88 s
+DEEPMD INFO    batch  172500 training time 75.72 s, testing time 0.13 s, total wall time 76.01 s
+DEEPMD INFO    batch  173000 training time 75.04 s, testing time 0.15 s, total wall time 75.36 s
+DEEPMD INFO    batch  173500 training time 75.37 s, testing time 0.13 s, total wall time 75.66 s
+DEEPMD INFO    batch  174000 training time 75.12 s, testing time 0.14 s, total wall time 75.43 s
+DEEPMD INFO    batch  174500 training time 75.59 s, testing time 0.13 s, total wall time 75.89 s
+DEEPMD INFO    batch  175000 training time 75.93 s, testing time 0.13 s, total wall time 76.24 s
+DEEPMD INFO    batch  175500 training time 76.02 s, testing time 0.13 s, total wall time 76.33 s
+DEEPMD INFO    batch  176000 training time 76.52 s, testing time 0.14 s, total wall time 76.83 s
+DEEPMD INFO    batch  176500 training time 75.26 s, testing time 0.12 s, total wall time 75.57 s
+DEEPMD INFO    batch  177000 training time 75.84 s, testing time 0.13 s, total wall time 76.14 s
+DEEPMD INFO    batch  177500 training time 75.81 s, testing time 0.13 s, total wall time 76.11 s
+DEEPMD INFO    batch  178000 training time 75.99 s, testing time 0.13 s, total wall time 76.29 s
+DEEPMD INFO    batch  178500 training time 76.15 s, testing time 0.13 s, total wall time 76.45 s
+DEEPMD INFO    batch  179000 training time 75.40 s, testing time 0.13 s, total wall time 75.70 s
+DEEPMD INFO    batch  179500 training time 74.35 s, testing time 0.13 s, total wall time 74.66 s
+DEEPMD INFO    batch  180000 training time 74.31 s, testing time 0.13 s, total wall time 74.61 s
+DEEPMD INFO    batch  180500 training time 74.57 s, testing time 0.12 s, total wall time 74.87 s
+DEEPMD INFO    batch  181000 training time 74.77 s, testing time 0.13 s, total wall time 75.08 s
+DEEPMD INFO    batch  181500 training time 74.55 s, testing time 0.15 s, total wall time 74.87 s
+DEEPMD INFO    batch  182000 training time 73.98 s, testing time 0.12 s, total wall time 74.28 s
+DEEPMD INFO    batch  182500 training time 74.83 s, testing time 0.14 s, total wall time 75.14 s
+DEEPMD INFO    batch  183000 training time 74.03 s, testing time 0.13 s, total wall time 74.34 s
+DEEPMD INFO    batch  183500 training time 74.62 s, testing time 0.13 s, total wall time 74.92 s
+DEEPMD INFO    batch  184000 training time 73.88 s, testing time 0.14 s, total wall time 74.19 s
+DEEPMD INFO    batch  184500 training time 74.09 s, testing time 0.14 s, total wall time 74.39 s
+DEEPMD INFO    batch  185000 training time 74.36 s, testing time 0.12 s, total wall time 74.65 s
+DEEPMD INFO    batch  185500 training time 74.15 s, testing time 0.12 s, total wall time 74.45 s
+DEEPMD INFO    batch  186000 training time 74.56 s, testing time 0.13 s, total wall time 74.87 s
+DEEPMD INFO    batch  186500 training time 74.19 s, testing time 0.12 s, total wall time 74.50 s
+DEEPMD INFO    batch  187000 training time 74.44 s, testing time 0.13 s, total wall time 74.75 s
+DEEPMD INFO    batch  187500 training time 74.13 s, testing time 0.13 s, total wall time 74.42 s
+DEEPMD INFO    batch  188000 training time 74.36 s, testing time 0.13 s, total wall time 74.66 s
+DEEPMD INFO    batch  188500 training time 74.28 s, testing time 0.12 s, total wall time 74.57 s
+DEEPMD INFO    batch  189000 training time 74.69 s, testing time 0.12 s, total wall time 74.99 s
+DEEPMD INFO    batch  189500 training time 74.22 s, testing time 0.13 s, total wall time 74.53 s
+DEEPMD INFO    batch  190000 training time 73.88 s, testing time 0.13 s, total wall time 74.18 s
+DEEPMD INFO    batch  190500 training time 74.60 s, testing time 0.13 s, total wall time 74.90 s
+DEEPMD INFO    batch  191000 training time 74.61 s, testing time 0.13 s, total wall time 74.91 s
+DEEPMD INFO    batch  191500 training time 74.01 s, testing time 0.12 s, total wall time 74.30 s
+DEEPMD INFO    batch  192000 training time 73.28 s, testing time 0.13 s, total wall time 73.58 s
+DEEPMD INFO    batch  192500 training time 74.29 s, testing time 0.12 s, total wall time 74.59 s
+DEEPMD INFO    batch  193000 training time 74.58 s, testing time 0.13 s, total wall time 74.88 s
+DEEPMD INFO    batch  193500 training time 74.45 s, testing time 0.13 s, total wall time 74.75 s
+DEEPMD INFO    batch  194000 training time 74.53 s, testing time 0.13 s, total wall time 74.84 s
+DEEPMD INFO    batch  194500 training time 74.08 s, testing time 0.13 s, total wall time 74.38 s
+DEEPMD INFO    batch  195000 training time 74.42 s, testing time 0.13 s, total wall time 74.72 s
+DEEPMD INFO    batch  195500 training time 74.23 s, testing time 0.14 s, total wall time 74.54 s
+DEEPMD INFO    batch  196000 training time 74.11 s, testing time 0.13 s, total wall time 74.42 s
+DEEPMD INFO    batch  196500 training time 74.08 s, testing time 0.13 s, total wall time 74.39 s
+DEEPMD INFO    batch  197000 training time 74.58 s, testing time 0.13 s, total wall time 74.89 s
+DEEPMD INFO    batch  197500 training time 74.07 s, testing time 0.13 s, total wall time 74.38 s
+DEEPMD INFO    batch  198000 training time 74.17 s, testing time 0.13 s, total wall time 74.47 s
+DEEPMD INFO    batch  198500 training time 74.66 s, testing time 0.13 s, total wall time 74.96 s
+DEEPMD INFO    batch  199000 training time 74.77 s, testing time 0.14 s, total wall time 75.08 s
+DEEPMD INFO    batch  199500 training time 74.79 s, testing time 0.13 s, total wall time 75.09 s
+DEEPMD INFO    batch  200000 training time 75.23 s, testing time 0.14 s, total wall time 75.55 s
+DEEPMD INFO    batch  200500 training time 74.33 s, testing time 0.13 s, total wall time 74.63 s
+DEEPMD INFO    batch  201000 training time 74.71 s, testing time 0.13 s, total wall time 75.03 s
+DEEPMD INFO    batch  201500 training time 74.61 s, testing time 0.12 s, total wall time 74.91 s
+DEEPMD INFO    batch  202000 training time 74.83 s, testing time 0.13 s, total wall time 75.13 s
+DEEPMD INFO    batch  202500 training time 74.08 s, testing time 0.13 s, total wall time 74.38 s
+DEEPMD INFO    batch  203000 training time 73.11 s, testing time 0.13 s, total wall time 73.42 s
+DEEPMD INFO    batch  203500 training time 74.26 s, testing time 0.13 s, total wall time 74.56 s
+DEEPMD INFO    batch  204000 training time 74.49 s, testing time 0.13 s, total wall time 74.79 s
+DEEPMD INFO    batch  204500 training time 74.67 s, testing time 0.14 s, total wall time 74.98 s
+DEEPMD INFO    batch  205000 training time 74.44 s, testing time 0.13 s, total wall time 74.73 s
+DEEPMD INFO    batch  205500 training time 74.54 s, testing time 0.12 s, total wall time 74.83 s
+DEEPMD INFO    batch  206000 training time 74.37 s, testing time 0.13 s, total wall time 74.67 s
+DEEPMD INFO    batch  206500 training time 74.03 s, testing time 0.13 s, total wall time 74.32 s
+DEEPMD INFO    batch  207000 training time 74.43 s, testing time 0.13 s, total wall time 74.74 s
+DEEPMD INFO    batch  207500 training time 74.53 s, testing time 0.14 s, total wall time 74.84 s
+DEEPMD INFO    batch  208000 training time 73.95 s, testing time 0.13 s, total wall time 74.25 s
+DEEPMD INFO    batch  208500 training time 74.69 s, testing time 0.13 s, total wall time 74.99 s
+DEEPMD INFO    batch  209000 training time 74.90 s, testing time 0.14 s, total wall time 75.22 s
+DEEPMD INFO    batch  209500 training time 74.67 s, testing time 0.12 s, total wall time 74.97 s
+DEEPMD INFO    batch  210000 training time 74.65 s, testing time 0.13 s, total wall time 74.95 s
+DEEPMD INFO    batch  210500 training time 74.54 s, testing time 0.13 s, total wall time 74.84 s
+DEEPMD INFO    batch  211000 training time 74.44 s, testing time 0.13 s, total wall time 74.75 s
+DEEPMD INFO    batch  211500 training time 74.08 s, testing time 0.14 s, total wall time 74.40 s
+DEEPMD INFO    batch  212000 training time 73.97 s, testing time 0.13 s, total wall time 74.28 s
+DEEPMD INFO    batch  212500 training time 74.38 s, testing time 0.13 s, total wall time 74.68 s
+DEEPMD INFO    batch  213000 training time 74.43 s, testing time 0.12 s, total wall time 74.73 s
+DEEPMD INFO    batch  213500 training time 74.22 s, testing time 0.14 s, total wall time 74.53 s
+DEEPMD INFO    batch  214000 training time 74.33 s, testing time 0.13 s, total wall time 74.63 s
+DEEPMD INFO    batch  214500 training time 75.06 s, testing time 0.14 s, total wall time 75.38 s
+DEEPMD INFO    batch  215000 training time 74.27 s, testing time 0.12 s, total wall time 74.57 s
+DEEPMD INFO    batch  215500 training time 74.24 s, testing time 0.12 s, total wall time 74.54 s
+DEEPMD INFO    batch  216000 training time 74.16 s, testing time 0.13 s, total wall time 74.47 s
+DEEPMD INFO    batch  216500 training time 74.34 s, testing time 0.14 s, total wall time 74.65 s
+DEEPMD INFO    batch  217000 training time 74.45 s, testing time 0.13 s, total wall time 74.76 s
+DEEPMD INFO    batch  217500 training time 74.09 s, testing time 0.13 s, total wall time 74.40 s
+DEEPMD INFO    batch  218000 training time 74.05 s, testing time 0.13 s, total wall time 74.35 s
+DEEPMD INFO    batch  218500 training time 74.86 s, testing time 0.12 s, total wall time 75.16 s
+DEEPMD INFO    batch  219000 training time 75.06 s, testing time 0.13 s, total wall time 75.36 s
+DEEPMD INFO    batch  219500 training time 74.60 s, testing time 0.14 s, total wall time 74.91 s
+DEEPMD INFO    batch  220000 training time 74.47 s, testing time 0.13 s, total wall time 74.78 s
+DEEPMD INFO    batch  220500 training time 74.58 s, testing time 0.14 s, total wall time 74.89 s
+DEEPMD INFO    batch  221000 training time 74.60 s, testing time 0.13 s, total wall time 74.90 s
+DEEPMD INFO    batch  221500 training time 75.63 s, testing time 0.14 s, total wall time 75.95 s
+DEEPMD INFO    batch  222000 training time 74.57 s, testing time 0.13 s, total wall time 74.88 s
+DEEPMD INFO    batch  222500 training time 74.26 s, testing time 0.13 s, total wall time 74.56 s
+DEEPMD INFO    batch  223000 training time 74.86 s, testing time 0.13 s, total wall time 75.16 s
+DEEPMD INFO    batch  223500 training time 74.60 s, testing time 0.15 s, total wall time 74.93 s
+DEEPMD INFO    batch  224000 training time 74.95 s, testing time 0.13 s, total wall time 75.26 s
+DEEPMD INFO    batch  224500 training time 74.63 s, testing time 0.15 s, total wall time 74.95 s
+DEEPMD INFO    batch  225000 training time 76.18 s, testing time 0.13 s, total wall time 76.48 s
+DEEPMD INFO    batch  225500 training time 72.50 s, testing time 0.14 s, total wall time 72.80 s
+DEEPMD INFO    batch  226000 training time 72.20 s, testing time 0.13 s, total wall time 72.49 s
+DEEPMD INFO    batch  226500 training time 72.25 s, testing time 0.12 s, total wall time 72.54 s
+DEEPMD INFO    batch  227000 training time 72.31 s, testing time 0.13 s, total wall time 72.61 s
+DEEPMD INFO    batch  227500 training time 72.57 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch  228000 training time 72.64 s, testing time 0.13 s, total wall time 72.94 s
+DEEPMD INFO    batch  228500 training time 72.88 s, testing time 0.12 s, total wall time 73.17 s
+DEEPMD INFO    batch  229000 training time 73.03 s, testing time 0.13 s, total wall time 73.33 s
+DEEPMD INFO    batch  229500 training time 72.94 s, testing time 0.13 s, total wall time 73.23 s
+DEEPMD INFO    batch  230000 training time 72.34 s, testing time 0.13 s, total wall time 72.64 s
+DEEPMD INFO    batch  230500 training time 72.69 s, testing time 0.13 s, total wall time 72.99 s
+DEEPMD INFO    batch  231000 training time 72.87 s, testing time 0.13 s, total wall time 73.17 s
+DEEPMD INFO    batch  231500 training time 72.20 s, testing time 0.13 s, total wall time 72.50 s
+DEEPMD INFO    batch  232000 training time 72.57 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch  232500 training time 73.23 s, testing time 0.12 s, total wall time 73.52 s
+DEEPMD INFO    batch  233000 training time 72.95 s, testing time 0.12 s, total wall time 73.25 s
+DEEPMD INFO    batch  233500 training time 73.31 s, testing time 0.14 s, total wall time 73.62 s
+DEEPMD INFO    batch  234000 training time 73.36 s, testing time 0.12 s, total wall time 73.66 s
+DEEPMD INFO    batch  234500 training time 72.98 s, testing time 0.13 s, total wall time 73.28 s
+DEEPMD INFO    batch  235000 training time 73.11 s, testing time 0.13 s, total wall time 73.41 s
+DEEPMD INFO    batch  235500 training time 72.66 s, testing time 0.12 s, total wall time 72.96 s
+DEEPMD INFO    batch  236000 training time 72.84 s, testing time 0.13 s, total wall time 73.14 s
+DEEPMD INFO    batch  236500 training time 72.80 s, testing time 0.13 s, total wall time 73.11 s
+DEEPMD INFO    batch  237000 training time 72.72 s, testing time 0.14 s, total wall time 73.04 s
+DEEPMD INFO    batch  237500 training time 73.54 s, testing time 0.13 s, total wall time 73.85 s
+DEEPMD INFO    batch  238000 training time 73.18 s, testing time 0.13 s, total wall time 73.48 s
+DEEPMD INFO    batch  238500 training time 73.18 s, testing time 0.13 s, total wall time 73.48 s
+DEEPMD INFO    batch  239000 training time 73.16 s, testing time 0.13 s, total wall time 73.47 s
+DEEPMD INFO    batch  239500 training time 72.96 s, testing time 0.13 s, total wall time 73.26 s
+DEEPMD INFO    batch  240000 training time 72.97 s, testing time 0.14 s, total wall time 73.28 s
+DEEPMD INFO    saved checkpoint model.ckpt
+DEEPMD INFO    batch  240500 training time 72.90 s, testing time 0.13 s, total wall time 73.70 s
+DEEPMD INFO    batch  241000 training time 72.97 s, testing time 0.13 s, total wall time 73.27 s
+DEEPMD INFO    batch  241500 training time 73.43 s, testing time 0.14 s, total wall time 73.74 s
+DEEPMD INFO    batch  242000 training time 73.14 s, testing time 0.13 s, total wall time 73.44 s
+DEEPMD INFO    batch  242500 training time 72.79 s, testing time 0.14 s, total wall time 73.10 s
+DEEPMD INFO    batch  243000 training time 73.42 s, testing time 0.13 s, total wall time 73.72 s
+DEEPMD INFO    batch  243500 training time 73.41 s, testing time 0.12 s, total wall time 73.71 s
+DEEPMD INFO    batch  244000 training time 72.92 s, testing time 0.13 s, total wall time 73.22 s
+DEEPMD INFO    batch  244500 training time 73.24 s, testing time 0.13 s, total wall time 73.54 s
+DEEPMD INFO    batch  245000 training time 72.79 s, testing time 0.13 s, total wall time 73.09 s
+DEEPMD INFO    batch  245500 training time 73.06 s, testing time 0.13 s, total wall time 73.36 s
+DEEPMD INFO    batch  246000 training time 73.31 s, testing time 0.13 s, total wall time 73.62 s
+DEEPMD INFO    batch  246500 training time 73.19 s, testing time 0.13 s, total wall time 73.50 s
+DEEPMD INFO    batch  247000 training time 73.40 s, testing time 0.13 s, total wall time 73.70 s
+DEEPMD INFO    batch  247500 training time 73.37 s, testing time 0.13 s, total wall time 73.67 s
+DEEPMD INFO    batch  248000 training time 73.10 s, testing time 0.14 s, total wall time 73.41 s
+DEEPMD INFO    batch  248500 training time 72.81 s, testing time 0.13 s, total wall time 73.11 s
+DEEPMD INFO    batch  249000 training time 73.29 s, testing time 0.13 s, total wall time 73.59 s
+DEEPMD INFO    batch  249500 training time 73.65 s, testing time 0.13 s, total wall time 73.96 s
+DEEPMD INFO    batch  250000 training time 72.96 s, testing time 0.13 s, total wall time 73.26 s
+DEEPMD INFO    batch  250500 training time 73.47 s, testing time 0.13 s, total wall time 73.78 s
+DEEPMD INFO    batch  251000 training time 72.83 s, testing time 0.13 s, total wall time 73.13 s
+DEEPMD INFO    batch  251500 training time 72.99 s, testing time 0.13 s, total wall time 73.29 s
+DEEPMD INFO    batch  252000 training time 73.17 s, testing time 0.14 s, total wall time 73.48 s
+DEEPMD INFO    batch  252500 training time 72.76 s, testing time 0.13 s, total wall time 73.07 s
+DEEPMD INFO    batch  253000 training time 73.70 s, testing time 0.13 s, total wall time 74.00 s
+DEEPMD INFO    batch  253500 training time 72.32 s, testing time 0.13 s, total wall time 72.61 s
+DEEPMD INFO    batch  254000 training time 72.28 s, testing time 0.13 s, total wall time 72.58 s
+DEEPMD INFO    batch  254500 training time 73.14 s, testing time 0.13 s, total wall time 73.45 s
+DEEPMD INFO    batch  255000 training time 72.60 s, testing time 0.12 s, total wall time 72.90 s
+DEEPMD INFO    batch  255500 training time 73.01 s, testing time 0.13 s, total wall time 73.32 s
+DEEPMD INFO    batch  256000 training time 72.88 s, testing time 0.14 s, total wall time 73.20 s
+DEEPMD INFO    batch  256500 training time 72.69 s, testing time 0.13 s, total wall time 72.98 s
+DEEPMD INFO    batch  257000 training time 73.36 s, testing time 0.13 s, total wall time 73.68 s
+DEEPMD INFO    batch  257500 training time 72.45 s, testing time 0.13 s, total wall time 72.76 s
+DEEPMD INFO    batch  258000 training time 72.89 s, testing time 0.12 s, total wall time 73.19 s
+DEEPMD INFO    batch  258500 training time 73.32 s, testing time 0.14 s, total wall time 73.62 s
+DEEPMD INFO    batch  259000 training time 73.37 s, testing time 0.13 s, total wall time 73.68 s
+DEEPMD INFO    batch  259500 training time 73.18 s, testing time 0.13 s, total wall time 73.49 s
+DEEPMD INFO    batch  260000 training time 73.55 s, testing time 0.14 s, total wall time 73.86 s
+DEEPMD INFO    batch  260500 training time 72.87 s, testing time 0.12 s, total wall time 73.16 s
+DEEPMD INFO    batch  261000 training time 71.90 s, testing time 0.13 s, total wall time 72.20 s
+DEEPMD INFO    batch  261500 training time 73.02 s, testing time 0.12 s, total wall time 73.33 s
+DEEPMD INFO    batch  262000 training time 73.38 s, testing time 0.13 s, total wall time 73.68 s
+DEEPMD INFO    batch  262500 training time 70.68 s, testing time 0.13 s, total wall time 70.98 s
+DEEPMD INFO    batch  263000 training time 72.21 s, testing time 0.14 s, total wall time 72.51 s
+DEEPMD INFO    batch  263500 training time 72.72 s, testing time 0.13 s, total wall time 73.01 s
+DEEPMD INFO    batch  264000 training time 72.80 s, testing time 0.13 s, total wall time 73.10 s
+DEEPMD INFO    batch  264500 training time 72.15 s, testing time 0.12 s, total wall time 72.44 s
+DEEPMD INFO    batch  265000 training time 72.91 s, testing time 0.13 s, total wall time 73.21 s
+DEEPMD INFO    batch  265500 training time 72.39 s, testing time 0.14 s, total wall time 72.69 s
+DEEPMD INFO    batch  266000 training time 72.80 s, testing time 0.13 s, total wall time 73.10 s
+DEEPMD INFO    batch  266500 training time 72.50 s, testing time 0.13 s, total wall time 72.79 s
+DEEPMD INFO    batch  267000 training time 72.65 s, testing time 0.14 s, total wall time 72.96 s
+DEEPMD INFO    batch  267500 training time 70.31 s, testing time 0.12 s, total wall time 70.60 s
+DEEPMD INFO    batch  268000 training time 71.86 s, testing time 0.13 s, total wall time 72.16 s
+DEEPMD INFO    batch  268500 training time 72.85 s, testing time 0.14 s, total wall time 73.15 s
+DEEPMD INFO    batch  269000 training time 73.25 s, testing time 0.14 s, total wall time 73.56 s
+DEEPMD INFO    batch  269500 training time 72.72 s, testing time 0.13 s, total wall time 73.02 s
+DEEPMD INFO    batch  270000 training time 73.34 s, testing time 0.12 s, total wall time 73.63 s
+DEEPMD INFO    batch  270500 training time 73.14 s, testing time 0.13 s, total wall time 73.44 s
+DEEPMD INFO    batch  271000 training time 73.03 s, testing time 0.14 s, total wall time 73.35 s
+DEEPMD INFO    batch  271500 training time 73.15 s, testing time 0.14 s, total wall time 73.46 s
+DEEPMD INFO    batch  272000 training time 72.78 s, testing time 0.13 s, total wall time 73.07 s
+DEEPMD INFO    batch  272500 training time 72.81 s, testing time 0.14 s, total wall time 73.12 s
+DEEPMD INFO    batch  273000 training time 72.95 s, testing time 0.12 s, total wall time 73.25 s
+DEEPMD INFO    batch  273500 training time 72.72 s, testing time 0.13 s, total wall time 73.02 s
+DEEPMD INFO    batch  274000 training time 73.68 s, testing time 0.14 s, total wall time 73.98 s
+DEEPMD INFO    batch  274500 training time 73.03 s, testing time 0.13 s, total wall time 73.33 s
+DEEPMD INFO    batch  275000 training time 73.86 s, testing time 0.13 s, total wall time 74.16 s
+DEEPMD INFO    batch  275500 training time 72.56 s, testing time 0.13 s, total wall time 72.86 s
+DEEPMD INFO    batch  276000 training time 72.16 s, testing time 0.14 s, total wall time 72.47 s
+DEEPMD INFO    batch  276500 training time 72.61 s, testing time 0.13 s, total wall time 72.91 s
+DEEPMD INFO    batch  277000 training time 73.68 s, testing time 0.13 s, total wall time 73.98 s
+DEEPMD INFO    batch  277500 training time 73.10 s, testing time 0.13 s, total wall time 73.40 s
+DEEPMD INFO    batch  278000 training time 73.04 s, testing time 0.12 s, total wall time 73.33 s
+DEEPMD INFO    batch  278500 training time 73.61 s, testing time 0.12 s, total wall time 73.90 s
+DEEPMD INFO    batch  279000 training time 73.20 s, testing time 0.13 s, total wall time 73.49 s
+DEEPMD INFO    batch  279500 training time 72.50 s, testing time 0.13 s, total wall time 72.80 s
+DEEPMD INFO    batch  280000 training time 73.87 s, testing time 0.13 s, total wall time 74.17 s
+DEEPMD INFO    batch  280500 training time 72.83 s, testing time 0.12 s, total wall time 73.13 s
+DEEPMD INFO    batch  281000 training time 73.13 s, testing time 0.13 s, total wall time 73.43 s
+DEEPMD INFO    batch  281500 training time 73.39 s, testing time 0.13 s, total wall time 73.68 s
+DEEPMD INFO    batch  282000 training time 71.90 s, testing time 0.12 s, total wall time 72.21 s
+DEEPMD INFO    batch  282500 training time 72.92 s, testing time 0.13 s, total wall time 73.24 s
+DEEPMD INFO    batch  283000 training time 72.86 s, testing time 0.13 s, total wall time 73.16 s
+DEEPMD INFO    batch  283500 training time 72.70 s, testing time 0.13 s, total wall time 73.00 s
+DEEPMD INFO    batch  284000 training time 72.92 s, testing time 0.12 s, total wall time 73.21 s
+DEEPMD INFO    batch  284500 training time 72.84 s, testing time 0.13 s, total wall time 73.15 s
+DEEPMD INFO    batch  285000 training time 72.83 s, testing time 0.13 s, total wall time 73.12 s
+DEEPMD INFO    batch  285500 training time 73.35 s, testing time 0.13 s, total wall time 73.65 s
+DEEPMD INFO    batch  286000 training time 72.96 s, testing time 0.14 s, total wall time 73.26 s
+DEEPMD INFO    batch  286500 training time 72.83 s, testing time 0.13 s, total wall time 73.13 s
+DEEPMD INFO    batch  287000 training time 73.11 s, testing time 0.14 s, total wall time 73.42 s
+DEEPMD INFO    batch  287500 training time 73.36 s, testing time 0.13 s, total wall time 73.65 s
+DEEPMD INFO    batch  288000 training time 73.05 s, testing time 0.13 s, total wall time 73.35 s
+DEEPMD INFO    batch  288500 training time 72.98 s, testing time 0.14 s, total wall time 73.29 s
+DEEPMD INFO    batch  289000 training time 73.26 s, testing time 0.13 s, total wall time 73.57 s
+DEEPMD INFO    batch  289500 training time 72.79 s, testing time 0.13 s, total wall time 73.09 s
+DEEPMD INFO    batch  290000 training time 72.54 s, testing time 0.13 s, total wall time 72.85 s
+DEEPMD INFO    batch  290500 training time 73.07 s, testing time 0.15 s, total wall time 73.39 s
+DEEPMD INFO    batch  291000 training time 73.17 s, testing time 0.12 s, total wall time 73.46 s
+DEEPMD INFO    batch  291500 training time 72.92 s, testing time 0.12 s, total wall time 73.22 s
+DEEPMD INFO    batch  292000 training time 72.64 s, testing time 0.12 s, total wall time 72.93 s
+DEEPMD INFO    batch  292500 training time 73.24 s, testing time 0.13 s, total wall time 73.55 s
+DEEPMD INFO    batch  293000 training time 73.54 s, testing time 0.12 s, total wall time 73.83 s
+DEEPMD INFO    batch  293500 training time 73.34 s, testing time 0.13 s, total wall time 73.64 s
+DEEPMD INFO    batch  294000 training time 73.16 s, testing time 0.13 s, total wall time 73.47 s
+DEEPMD INFO    batch  294500 training time 72.79 s, testing time 0.13 s, total wall time 73.09 s
+DEEPMD INFO    batch  295000 training time 72.81 s, testing time 0.13 s, total wall time 73.11 s
+DEEPMD INFO    batch  295500 training time 73.62 s, testing time 0.13 s, total wall time 73.92 s
+DEEPMD INFO    batch  296000 training time 73.01 s, testing time 0.13 s, total wall time 73.32 s
+DEEPMD INFO    batch  296500 training time 72.65 s, testing time 0.13 s, total wall time 72.95 s
+DEEPMD INFO    batch  297000 training time 73.15 s, testing time 0.13 s, total wall time 73.44 s
+DEEPMD INFO    batch  297500 training time 72.87 s, testing time 0.13 s, total wall time 73.17 s
+DEEPMD INFO    batch  298000 training time 73.25 s, testing time 0.14 s, total wall time 73.56 s
+DEEPMD INFO    batch  298500 training time 73.10 s, testing time 0.13 s, total wall time 73.40 s
+DEEPMD INFO    batch  299000 training time 72.72 s, testing time 0.13 s, total wall time 73.03 s
+DEEPMD INFO    batch  299500 training time 73.35 s, testing time 0.13 s, total wall time 73.66 s
+DEEPMD INFO    batch  300000 training time 72.89 s, testing time 0.13 s, total wall time 73.19 s
+DEEPMD INFO    batch  300500 training time 73.49 s, testing time 0.13 s, total wall time 73.79 s
+DEEPMD INFO    batch  301000 training time 72.96 s, testing time 0.13 s, total wall time 73.26 s
+DEEPMD INFO    batch  301500 training time 72.84 s, testing time 0.12 s, total wall time 73.13 s
+DEEPMD INFO    batch  302000 training time 72.91 s, testing time 0.13 s, total wall time 73.22 s
+DEEPMD INFO    batch  302500 training time 73.01 s, testing time 0.12 s, total wall time 73.30 s
+DEEPMD INFO    batch  303000 training time 72.94 s, testing time 0.12 s, total wall time 73.24 s
+DEEPMD INFO    batch  303500 training time 72.84 s, testing time 0.14 s, total wall time 73.16 s
+DEEPMD INFO    batch  304000 training time 72.79 s, testing time 0.12 s, total wall time 73.09 s
+DEEPMD INFO    batch  304500 training time 73.03 s, testing time 0.13 s, total wall time 73.32 s
+DEEPMD INFO    batch  305000 training time 72.98 s, testing time 0.12 s, total wall time 73.27 s
+DEEPMD INFO    batch  305500 training time 72.61 s, testing time 0.13 s, total wall time 72.90 s
+DEEPMD INFO    batch  306000 training time 73.12 s, testing time 0.13 s, total wall time 73.43 s
+DEEPMD INFO    batch  306500 training time 72.80 s, testing time 0.14 s, total wall time 73.11 s
+DEEPMD INFO    batch  307000 training time 72.87 s, testing time 0.13 s, total wall time 73.17 s
+DEEPMD INFO    batch  307500 training time 72.37 s, testing time 0.14 s, total wall time 72.68 s
+DEEPMD INFO    batch  308000 training time 72.97 s, testing time 0.13 s, total wall time 73.27 s
+DEEPMD INFO    batch  308500 training time 73.15 s, testing time 0.13 s, total wall time 73.44 s
+DEEPMD INFO    batch  309000 training time 73.17 s, testing time 0.14 s, total wall time 73.47 s
+DEEPMD INFO    batch  309500 training time 72.91 s, testing time 0.13 s, total wall time 73.21 s
+DEEPMD INFO    batch  310000 training time 72.84 s, testing time 0.13 s, total wall time 73.14 s
+DEEPMD INFO    batch  310500 training time 73.09 s, testing time 0.13 s, total wall time 73.39 s
+DEEPMD INFO    batch  311000 training time 72.00 s, testing time 0.13 s, total wall time 72.30 s
+DEEPMD INFO    batch  311500 training time 72.23 s, testing time 0.13 s, total wall time 72.55 s
+DEEPMD INFO    batch  312000 training time 73.09 s, testing time 0.13 s, total wall time 73.39 s
+DEEPMD INFO    batch  312500 training time 72.86 s, testing time 0.14 s, total wall time 73.17 s
+DEEPMD INFO    batch  313000 training time 72.67 s, testing time 0.14 s, total wall time 72.98 s
+DEEPMD INFO    batch  313500 training time 72.57 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch  314000 training time 72.72 s, testing time 0.13 s, total wall time 73.01 s
+DEEPMD INFO    batch  314500 training time 74.28 s, testing time 0.13 s, total wall time 74.58 s
+DEEPMD INFO    batch  315000 training time 72.85 s, testing time 0.14 s, total wall time 73.16 s
+DEEPMD INFO    batch  315500 training time 73.13 s, testing time 0.13 s, total wall time 73.43 s
+DEEPMD INFO    batch  316000 training time 73.28 s, testing time 0.14 s, total wall time 73.59 s
+DEEPMD INFO    batch  316500 training time 73.52 s, testing time 0.13 s, total wall time 73.82 s
+DEEPMD INFO    batch  317000 training time 73.07 s, testing time 0.13 s, total wall time 73.37 s
+DEEPMD INFO    batch  317500 training time 72.61 s, testing time 0.13 s, total wall time 72.91 s
+DEEPMD INFO    batch  318000 training time 72.72 s, testing time 0.13 s, total wall time 73.01 s
+DEEPMD INFO    batch  318500 training time 73.43 s, testing time 0.13 s, total wall time 73.73 s
+DEEPMD INFO    batch  319000 training time 72.85 s, testing time 0.13 s, total wall time 73.15 s
+DEEPMD INFO    batch  319500 training time 72.79 s, testing time 0.13 s, total wall time 73.08 s
+DEEPMD INFO    batch  320000 training time 72.96 s, testing time 0.13 s, total wall time 73.26 s
+DEEPMD INFO    saved checkpoint model.ckpt
+DEEPMD INFO    batch  320500 training time 72.77 s, testing time 0.12 s, total wall time 73.57 s
+DEEPMD INFO    batch  321000 training time 72.73 s, testing time 0.14 s, total wall time 73.04 s
+DEEPMD INFO    batch  321500 training time 73.43 s, testing time 0.12 s, total wall time 73.72 s
+DEEPMD INFO    batch  322000 training time 72.87 s, testing time 0.13 s, total wall time 73.17 s
+DEEPMD INFO    batch  322500 training time 73.15 s, testing time 0.13 s, total wall time 73.45 s
+DEEPMD INFO    batch  323000 training time 72.71 s, testing time 0.13 s, total wall time 73.01 s
+DEEPMD INFO    batch  323500 training time 72.10 s, testing time 0.13 s, total wall time 72.40 s
+DEEPMD INFO    batch  324000 training time 72.35 s, testing time 0.13 s, total wall time 72.65 s
+DEEPMD INFO    batch  324500 training time 72.85 s, testing time 0.13 s, total wall time 73.15 s
+DEEPMD INFO    batch  325000 training time 72.63 s, testing time 0.13 s, total wall time 72.94 s
+DEEPMD INFO    batch  325500 training time 72.90 s, testing time 0.13 s, total wall time 73.19 s
+DEEPMD INFO    batch  326000 training time 72.48 s, testing time 0.13 s, total wall time 72.78 s
+DEEPMD INFO    batch  326500 training time 72.85 s, testing time 0.13 s, total wall time 73.16 s
+DEEPMD INFO    batch  327000 training time 72.76 s, testing time 0.13 s, total wall time 73.06 s
+DEEPMD INFO    batch  327500 training time 72.86 s, testing time 0.13 s, total wall time 73.16 s
+DEEPMD INFO    batch  328000 training time 72.79 s, testing time 0.14 s, total wall time 73.10 s
+DEEPMD INFO    batch  328500 training time 72.70 s, testing time 0.13 s, total wall time 73.00 s
+DEEPMD INFO    batch  329000 training time 73.13 s, testing time 0.13 s, total wall time 73.46 s
+DEEPMD INFO    batch  329500 training time 72.70 s, testing time 0.14 s, total wall time 73.01 s
+DEEPMD INFO    batch  330000 training time 72.98 s, testing time 0.13 s, total wall time 73.29 s
+DEEPMD INFO    batch  330500 training time 72.85 s, testing time 0.13 s, total wall time 73.15 s
+DEEPMD INFO    batch  331000 training time 72.58 s, testing time 0.13 s, total wall time 72.88 s
+DEEPMD INFO    batch  331500 training time 73.41 s, testing time 0.13 s, total wall time 73.70 s
+DEEPMD INFO    batch  332000 training time 72.63 s, testing time 0.13 s, total wall time 72.94 s
+DEEPMD INFO    batch  332500 training time 72.74 s, testing time 0.15 s, total wall time 73.07 s
+DEEPMD INFO    batch  333000 training time 73.57 s, testing time 0.14 s, total wall time 73.87 s
+DEEPMD INFO    batch  333500 training time 72.70 s, testing time 0.12 s, total wall time 72.98 s
+DEEPMD INFO    batch  334000 training time 72.72 s, testing time 0.12 s, total wall time 73.01 s
+DEEPMD INFO    batch  334500 training time 72.64 s, testing time 0.13 s, total wall time 72.94 s
+DEEPMD INFO    batch  335000 training time 72.27 s, testing time 0.13 s, total wall time 72.57 s
+DEEPMD INFO    batch  335500 training time 72.58 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch  336000 training time 72.21 s, testing time 0.13 s, total wall time 72.51 s
+DEEPMD INFO    batch  336500 training time 72.41 s, testing time 0.13 s, total wall time 72.70 s
+DEEPMD INFO    batch  337000 training time 71.36 s, testing time 0.14 s, total wall time 71.67 s
+DEEPMD INFO    batch  337500 training time 73.04 s, testing time 0.14 s, total wall time 73.35 s
+DEEPMD INFO    batch  338000 training time 72.98 s, testing time 0.13 s, total wall time 73.28 s
+DEEPMD INFO    batch  338500 training time 72.29 s, testing time 0.12 s, total wall time 72.58 s
+DEEPMD INFO    batch  339000 training time 72.59 s, testing time 0.13 s, total wall time 72.88 s
+DEEPMD INFO    batch  339500 training time 72.04 s, testing time 0.13 s, total wall time 72.34 s
+DEEPMD INFO    batch  340000 training time 72.44 s, testing time 0.14 s, total wall time 72.75 s
+DEEPMD INFO    batch  340500 training time 72.38 s, testing time 0.13 s, total wall time 72.68 s
+DEEPMD INFO    batch  341000 training time 72.71 s, testing time 0.13 s, total wall time 73.01 s
+DEEPMD INFO    batch  341500 training time 72.95 s, testing time 0.13 s, total wall time 73.25 s
+DEEPMD INFO    batch  342000 training time 73.03 s, testing time 0.13 s, total wall time 73.33 s
+DEEPMD INFO    batch  342500 training time 72.55 s, testing time 0.13 s, total wall time 72.84 s
+DEEPMD INFO    batch  343000 training time 72.62 s, testing time 0.13 s, total wall time 72.91 s
+DEEPMD INFO    batch  343500 training time 73.50 s, testing time 0.14 s, total wall time 73.80 s
+DEEPMD INFO    batch  344000 training time 72.75 s, testing time 0.12 s, total wall time 73.04 s
+DEEPMD INFO    batch  344500 training time 72.22 s, testing time 0.13 s, total wall time 72.52 s
+DEEPMD INFO    batch  345000 training time 72.69 s, testing time 0.13 s, total wall time 72.98 s
+DEEPMD INFO    batch  345500 training time 73.12 s, testing time 0.13 s, total wall time 73.42 s
+DEEPMD INFO    batch  346000 training time 72.50 s, testing time 0.13 s, total wall time 72.81 s
+DEEPMD INFO    batch  346500 training time 72.98 s, testing time 0.13 s, total wall time 73.28 s
+DEEPMD INFO    batch  347000 training time 72.55 s, testing time 0.12 s, total wall time 72.84 s
+DEEPMD INFO    batch  347500 training time 72.30 s, testing time 0.13 s, total wall time 72.59 s
+DEEPMD INFO    batch  348000 training time 72.77 s, testing time 0.13 s, total wall time 73.06 s
+DEEPMD INFO    batch  348500 training time 72.61 s, testing time 0.15 s, total wall time 72.93 s
+DEEPMD INFO    batch  349000 training time 72.56 s, testing time 0.13 s, total wall time 72.86 s
+DEEPMD INFO    batch  349500 training time 72.45 s, testing time 0.14 s, total wall time 72.75 s
+DEEPMD INFO    batch  350000 training time 72.90 s, testing time 0.13 s, total wall time 73.20 s
+DEEPMD INFO    batch  350500 training time 73.15 s, testing time 0.13 s, total wall time 73.45 s
+DEEPMD INFO    batch  351000 training time 73.31 s, testing time 0.13 s, total wall time 73.61 s
+DEEPMD INFO    batch  351500 training time 73.03 s, testing time 0.13 s, total wall time 73.33 s
+DEEPMD INFO    batch  352000 training time 72.94 s, testing time 0.13 s, total wall time 73.23 s
+DEEPMD INFO    batch  352500 training time 72.84 s, testing time 0.13 s, total wall time 73.14 s
+DEEPMD INFO    batch  353000 training time 72.57 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch  353500 training time 72.71 s, testing time 0.13 s, total wall time 73.01 s
+DEEPMD INFO    batch  354000 training time 73.64 s, testing time 0.14 s, total wall time 73.94 s
+DEEPMD INFO    batch  354500 training time 72.50 s, testing time 0.13 s, total wall time 72.79 s
+DEEPMD INFO    batch  355000 training time 72.39 s, testing time 0.13 s, total wall time 72.69 s
+DEEPMD INFO    batch  355500 training time 73.64 s, testing time 0.13 s, total wall time 73.94 s
+DEEPMD INFO    batch  356000 training time 73.19 s, testing time 0.13 s, total wall time 73.50 s
+DEEPMD INFO    batch  356500 training time 72.86 s, testing time 0.13 s, total wall time 73.17 s
+DEEPMD INFO    batch  357000 training time 72.18 s, testing time 0.13 s, total wall time 72.49 s
+DEEPMD INFO    batch  357500 training time 73.10 s, testing time 0.13 s, total wall time 73.40 s
+DEEPMD INFO    batch  358000 training time 73.06 s, testing time 0.14 s, total wall time 73.36 s
+DEEPMD INFO    batch  358500 training time 73.14 s, testing time 0.12 s, total wall time 73.43 s
+DEEPMD INFO    batch  359000 training time 73.18 s, testing time 0.13 s, total wall time 73.48 s
+DEEPMD INFO    batch  359500 training time 72.20 s, testing time 0.13 s, total wall time 72.49 s
+DEEPMD INFO    batch  360000 training time 72.42 s, testing time 0.12 s, total wall time 72.72 s
+DEEPMD INFO    batch  360500 training time 72.53 s, testing time 0.13 s, total wall time 72.83 s
+DEEPMD INFO    batch  361000 training time 72.83 s, testing time 0.13 s, total wall time 73.13 s
+DEEPMD INFO    batch  361500 training time 72.40 s, testing time 0.13 s, total wall time 72.69 s
+DEEPMD INFO    batch  362000 training time 73.04 s, testing time 0.13 s, total wall time 73.33 s
+DEEPMD INFO    batch  362500 training time 73.46 s, testing time 0.13 s, total wall time 73.76 s
+DEEPMD INFO    batch  363000 training time 72.73 s, testing time 0.13 s, total wall time 73.04 s
+DEEPMD INFO    batch  363500 training time 72.30 s, testing time 0.12 s, total wall time 72.59 s
+DEEPMD INFO    batch  364000 training time 73.00 s, testing time 0.13 s, total wall time 73.29 s
+DEEPMD INFO    batch  364500 training time 72.68 s, testing time 0.13 s, total wall time 72.98 s
+DEEPMD INFO    batch  365000 training time 72.92 s, testing time 0.13 s, total wall time 73.22 s
+DEEPMD INFO    batch  365500 training time 72.40 s, testing time 0.13 s, total wall time 72.70 s
+DEEPMD INFO    batch  366000 training time 72.69 s, testing time 0.14 s, total wall time 73.00 s
+DEEPMD INFO    batch  366500 training time 72.52 s, testing time 0.13 s, total wall time 72.82 s
+DEEPMD INFO    batch  367000 training time 71.87 s, testing time 0.13 s, total wall time 72.17 s
+DEEPMD INFO    batch  367500 training time 72.49 s, testing time 0.13 s, total wall time 72.78 s
+DEEPMD INFO    batch  368000 training time 72.37 s, testing time 0.13 s, total wall time 72.66 s
+DEEPMD INFO    batch  368500 training time 72.59 s, testing time 0.14 s, total wall time 72.90 s
+DEEPMD INFO    batch  369000 training time 72.57 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch  369500 training time 72.13 s, testing time 0.13 s, total wall time 72.43 s
+DEEPMD INFO    batch  370000 training time 72.49 s, testing time 0.14 s, total wall time 72.79 s
+DEEPMD INFO    batch  370500 training time 72.92 s, testing time 0.13 s, total wall time 73.23 s
+DEEPMD INFO    batch  371000 training time 72.56 s, testing time 0.13 s, total wall time 72.86 s
+DEEPMD INFO    batch  371500 training time 72.11 s, testing time 0.13 s, total wall time 72.41 s
+DEEPMD INFO    batch  372000 training time 72.46 s, testing time 0.12 s, total wall time 72.75 s
+DEEPMD INFO    batch  372500 training time 72.87 s, testing time 0.13 s, total wall time 73.18 s
+DEEPMD INFO    batch  373000 training time 72.91 s, testing time 0.13 s, total wall time 73.21 s
+DEEPMD INFO    batch  373500 training time 72.36 s, testing time 0.13 s, total wall time 72.66 s
+DEEPMD INFO    batch  374000 training time 70.33 s, testing time 0.12 s, total wall time 70.64 s
+DEEPMD INFO    batch  374500 training time 72.76 s, testing time 0.13 s, total wall time 73.06 s
+DEEPMD INFO    batch  375000 training time 72.17 s, testing time 0.14 s, total wall time 72.47 s
+DEEPMD INFO    batch  375500 training time 72.57 s, testing time 0.14 s, total wall time 72.88 s
+DEEPMD INFO    batch  376000 training time 72.39 s, testing time 0.13 s, total wall time 72.68 s
+DEEPMD INFO    batch  376500 training time 72.26 s, testing time 0.15 s, total wall time 72.58 s
+DEEPMD INFO    batch  377000 training time 72.38 s, testing time 0.13 s, total wall time 72.68 s
+DEEPMD INFO    batch  377500 training time 72.75 s, testing time 0.13 s, total wall time 73.04 s
+DEEPMD INFO    batch  378000 training time 72.72 s, testing time 0.13 s, total wall time 73.02 s
+DEEPMD INFO    batch  378500 training time 72.47 s, testing time 0.13 s, total wall time 72.77 s
+DEEPMD INFO    batch  379000 training time 72.57 s, testing time 0.13 s, total wall time 72.89 s
+DEEPMD INFO    batch  379500 training time 72.03 s, testing time 0.14 s, total wall time 72.34 s
+DEEPMD INFO    batch  380000 training time 72.44 s, testing time 0.13 s, total wall time 72.74 s
+DEEPMD INFO    batch  380500 training time 72.34 s, testing time 0.13 s, total wall time 72.64 s
+DEEPMD INFO    batch  381000 training time 72.16 s, testing time 0.14 s, total wall time 72.47 s
+DEEPMD INFO    batch  381500 training time 72.90 s, testing time 0.14 s, total wall time 73.21 s
+DEEPMD INFO    batch  382000 training time 72.80 s, testing time 0.14 s, total wall time 73.11 s
+DEEPMD INFO    batch  382500 training time 73.56 s, testing time 0.13 s, total wall time 74.22 s
+DEEPMD INFO    batch  383000 training time 72.85 s, testing time 0.13 s, total wall time 73.15 s
+DEEPMD INFO    batch  383500 training time 72.33 s, testing time 0.14 s, total wall time 72.63 s
+DEEPMD INFO    batch  384000 training time 72.49 s, testing time 0.13 s, total wall time 72.80 s
+DEEPMD INFO    batch  384500 training time 72.49 s, testing time 0.13 s, total wall time 72.79 s
+DEEPMD INFO    batch  385000 training time 73.40 s, testing time 0.13 s, total wall time 73.69 s
+DEEPMD INFO    batch  385500 training time 72.84 s, testing time 0.13 s, total wall time 73.15 s
+DEEPMD INFO    batch  386000 training time 72.92 s, testing time 0.13 s, total wall time 73.21 s
+DEEPMD INFO    batch  386500 training time 72.39 s, testing time 0.13 s, total wall time 72.70 s
+DEEPMD INFO    batch  387000 training time 72.54 s, testing time 0.13 s, total wall time 72.85 s
+DEEPMD INFO    batch  387500 training time 72.27 s, testing time 0.13 s, total wall time 72.57 s
+DEEPMD INFO    batch  388000 training time 72.33 s, testing time 0.12 s, total wall time 72.64 s
+DEEPMD INFO    batch  388500 training time 72.76 s, testing time 0.12 s, total wall time 73.06 s
+DEEPMD INFO    batch  389000 training time 72.33 s, testing time 0.13 s, total wall time 72.63 s
+DEEPMD INFO    batch  389500 training time 72.38 s, testing time 0.13 s, total wall time 72.68 s
+DEEPMD INFO    batch  390000 training time 73.44 s, testing time 0.13 s, total wall time 73.74 s
+DEEPMD INFO    batch  390500 training time 72.58 s, testing time 0.13 s, total wall time 72.87 s
+DEEPMD INFO    batch  391000 training time 72.81 s, testing time 0.13 s, total wall time 73.11 s
+DEEPMD INFO    batch  391500 training time 72.46 s, testing time 0.12 s, total wall time 72.76 s
+DEEPMD INFO    batch  392000 training time 72.82 s, testing time 0.14 s, total wall time 73.13 s
+DEEPMD INFO    batch  392500 training time 72.23 s, testing time 0.12 s, total wall time 72.52 s
+DEEPMD INFO    batch  393000 training time 72.28 s, testing time 0.13 s, total wall time 72.58 s
+DEEPMD INFO    batch  393500 training time 73.44 s, testing time 0.13 s, total wall time 73.74 s
+DEEPMD INFO    batch  394000 training time 72.54 s, testing time 0.13 s, total wall time 72.84 s
+DEEPMD INFO    batch  394500 training time 72.88 s, testing time 0.13 s, total wall time 73.18 s
+DEEPMD INFO    batch  395000 training time 73.07 s, testing time 0.12 s, total wall time 73.36 s
+DEEPMD INFO    batch  395500 training time 72.34 s, testing time 0.13 s, total wall time 72.64 s
+DEEPMD INFO    batch  396000 training time 72.45 s, testing time 0.13 s, total wall time 72.75 s
+DEEPMD INFO    batch  396500 training time 73.17 s, testing time 0.13 s, total wall time 73.46 s
+DEEPMD INFO    batch  397000 training time 72.58 s, testing time 0.12 s, total wall time 72.87 s
+DEEPMD INFO    batch  397500 training time 72.50 s, testing time 0.14 s, total wall time 72.81 s
+DEEPMD INFO    batch  398000 training time 72.60 s, testing time 0.14 s, total wall time 72.92 s
+DEEPMD INFO    batch  398500 training time 72.68 s, testing time 0.13 s, total wall time 72.98 s
+DEEPMD INFO    batch  399000 training time 72.76 s, testing time 0.12 s, total wall time 73.05 s
+DEEPMD INFO    batch  399500 training time 72.87 s, testing time 0.13 s, total wall time 73.18 s
+DEEPMD INFO    batch  400000 training time 72.89 s, testing time 0.14 s, total wall time 73.19 s
+DEEPMD INFO    saved checkpoint model.ckpt
+DEEPMD INFO    average training time: 0.1464 s/batch (exclude first 500 batches)
+DEEPMD INFO    finished training
+DEEPMD INFO    wall time: 58819.198 s
+2024-10-13 09:30:25.721768: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/python/compat/v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:root:To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, TF_INTRA_OP_PARALLELISM_THREADS, and TF_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+WARNING:root:Environment variable KMP_BLOCKTIME is empty. Use the default value 0
+WARNING:root:Environment variable KMP_AFFINITY is empty. Use the default value granularity=fine,verbose,compact,1,0
+2024-10-13 09:31:50.872951: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:375] MLIR V1 optimization pass is not enabled
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/importlib/__init__.py:169: UserWarning: The NumPy module was reloaded (imported a second time). This can in some cases result in small but subtle issues and is discouraged.
+  _bootstrap._exec(spec, module)
+DEEPMD INFO    The following nodes will be frozen: ['model_attr/model_version', 'model_attr/tmap', 't_mesh', 'descrpt_attr/ntypes', 'fitting_attr/dfparam', 'o_force', 'model_attr/model_type', 'train_attr/min_nbor_dist', 'o_atom_energy', 'descrpt_attr/rcut', 'o_virial', 'model_type', 'fitting_attr/daparam', 'o_atom_virial', 'o_energy', 'train_attr/training_script']
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/deepmd/entrypoints/freeze.py:379: convert_variables_to_constants (from tensorflow.python.framework.convert_to_constants) is deprecated and will be removed in a future version.
+Instructions for updating:
+This API was designed for TensorFlow v1. See https://www.tensorflow.org/guide/migrate for instructions on how to migrate your code to TensorFlow v2.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/deepmd/entrypoints/freeze.py:379: convert_variables_to_constants (from tensorflow.python.framework.convert_to_constants) is deprecated and will be removed in a future version.
+Instructions for updating:
+This API was designed for TensorFlow v1. See https://www.tensorflow.org/guide/migrate for instructions on how to migrate your code to TensorFlow v2.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/python/framework/convert_to_constants.py:946: extract_sub_graph (from tensorflow.python.framework.graph_util_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+This API was designed for TensorFlow v1. See https://www.tensorflow.org/guide/migrate for instructions on how to migrate your code to TensorFlow v2.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/python/framework/convert_to_constants.py:946: extract_sub_graph (from tensorflow.python.framework.graph_util_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+This API was designed for TensorFlow v1. See https://www.tensorflow.org/guide/migrate for instructions on how to migrate your code to TensorFlow v2.
+DEEPMD INFO    1129 ops in the final graph.

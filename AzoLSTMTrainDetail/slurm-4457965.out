@@ -1,0 +1,157 @@
+2024-10-30 09:44:41.405294: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/python/compat/v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:root:To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, TF_INTRA_OP_PARALLELISM_THREADS, and TF_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+WARNING:root:Environment variable KMP_BLOCKTIME is empty. Use the default value 0
+WARNING:root:Environment variable KMP_AFFINITY is empty. Use the default value granularity=fine,verbose,compact,1,0
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/importlib/__init__.py:169: UserWarning: The NumPy module was reloaded (imported a second time). This can in some cases result in small but subtle issues and is discouraged.
+  _bootstrap._exec(spec, module)
+OMP: Info #155: KMP_AFFINITY: Initial OS proc set respected: 18-20,37,39,40
+OMP: Info #217: KMP_AFFINITY: decoding x2APIC ids.
+OMP: Info #157: KMP_AFFINITY: 6 available OS procs
+OMP: Info #158: KMP_AFFINITY: Uniform topology
+OMP: Info #288: KMP_AFFINITY: topology layer "LL cache" is equivalent to "socket".
+OMP: Info #192: KMP_AFFINITY: 2 sockets x 3 cores/socket x 1 thread/core (6 total cores)
+OMP: Info #219: KMP_AFFINITY: OS proc to physical thread map:
+OMP: Info #172: KMP_AFFINITY: OS proc 18 maps to socket 0 core 18 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 19 maps to socket 0 core 19 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 20 maps to socket 0 core 20 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 37 maps to socket 1 core 5 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 39 maps to socket 1 core 7 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 40 maps to socket 1 core 8 thread 0 
+OMP: Info #255: KMP_AFFINITY: pid 59432 tid 59432 thread 0 bound to OS proc set 18
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/nequip/__init__.py:20: UserWarning: !! PyTorch version 1.13.1+cu117 found. Upstream issues in PyTorch versions 1.13.* and 2.* have been seen to cause unusual performance degredations on some CUDA systems that become worse over time; see https://github.com/mir-group/nequip/discussions/311. The best tested PyTorch version to use with CUDA devices is 1.11; while using other versions if you observe this problem, an unexpected lack of this problem, or other strange behavior, please post in the linked GitHub issue.
+  warnings.warn(
+[[ 3.25049485  1.37640701 -0.373389  ]
+ [ 2.10872562  1.26525779 -1.21059587]
+ [ 1.20629176  0.22484166 -0.98117175]
+ [ 1.4592418  -0.80263193 -0.07349691]
+ [ 2.51274445 -0.66342263  0.82261704]
+ [ 3.40142709  0.43232585  0.65450212]
+ [ 0.57365982 -1.96954972 -0.03441132]
+ [-0.59909447 -2.01028537 -0.0054719 ]
+ [-1.50436661 -0.86270436  0.13540846]
+ [-1.24188716  0.16936104  1.07424596]
+ [-2.13961648  1.21571449  1.19385557]
+ [-3.17363775  1.40609189  0.28201852]
+ [-3.3709479   0.43929245 -0.71157052]
+ [-2.49623373 -0.64413476 -0.78218474]
+ [-0.34018285  0.03613844  1.73988602]
+ [-2.66536597 -1.42521291 -1.40848298]
+ [-1.93813625  1.97520735  2.025612  ]
+ [-4.28869398  0.42116892 -1.47268475]
+ [-3.80958448  2.24393561  0.32620463]
+ [ 0.31261439 -0.04438403 -1.68916916]
+ [ 2.76584044 -1.44438952  1.62942248]
+ [ 1.8944932   2.22949034 -1.93000669]
+ [ 4.24565429  0.4090325   1.35385313]
+ [ 3.93129627  2.20985874 -0.36216772]]
+[6 6 6 6 6 6 7 7 6 6 6 6 6 6 1 1 1 1 1 1 1 1 1 1]
+(24, 42)
+OMP: Info #255: KMP_AFFINITY: pid 59432 tid 62457 thread 1 bound to OS proc set 19
+OMP: Info #255: KMP_AFFINITY: pid 59432 tid 62459 thread 3 bound to OS proc set 37
+OMP: Info #255: KMP_AFFINITY: pid 59432 tid 62458 thread 2 bound to OS proc set 20
+OMP: Info #255: KMP_AFFINITY: pid 59432 tid 62460 thread 4 bound to OS proc set 39
+OMP: Info #255: KMP_AFFINITY: pid 59432 tid 62461 thread 5 bound to OS proc set 40
+dataset_velo_fin.shape (1484, 32, 24, 3)
+dataset_x_fin.shape (13356, 32, 7)
+dataset_y_fin.shape (13356, 4)
+dataset_coor_fin.shape (13356, 32, 24, 3)
+dataset_velo_fin.shape (13356, 32, 24, 3)
+origin process fin
+blankmatrix_coor.shape (13356, 32, 24, 42)
+blankmatrix_velo.shape (13356, 32, 24, 42)
+(1, 1, 1, 42)
+[[[[ 2.54448849e+01  3.52703888e+02  4.88899963e+03  7.74393879e-10
+    -7.51443472e-11  5.37001623e-02  3.05339091e+01  4.23244769e+02
+     4.23245345e+02  5.86680097e+03  9.61560866e-10  2.02734581e-07
+     2.01950364e-07  6.69575299e-02  5.08898458e+00  7.05407930e+01
+     7.05408991e+01  9.77800154e+02  1.67845062e-10  3.28513922e-08
+     3.27563236e-08  1.16773673e-02  3.66407602e+01  5.07894608e+02
+     7.04016325e+03  1.32055420e-09 -1.62503747e-11  9.21605311e-02
+     6.10679354e+00  8.46491017e+01  8.46491056e+01  1.17336055e+03
+     2.16271448e-10  7.64736657e-09  7.64548070e-09  1.51012911e-02
+     1.01779906e+00  1.41081849e+01  1.95560095e+02  3.63825910e-11
+    -1.21711677e-12  2.53950195e-03]]]]
+(1, 1, 1, 42)
+[[[[ 2.92679009e+00  1.35152886e+00  1.53499229e+02  2.57987339e-01
+     2.07098160e-01  1.55499439e+01  3.39608693e+00  1.75383974e+00
+    -5.55508145e+00  2.72975096e+02  5.08842619e-01  8.79393567e-01
+     2.25270907e+00  3.06860599e+01  1.30241902e+00  5.08610596e-01
+     2.21944432e+00  7.92281135e+01  2.94182850e-02  1.86181185e+00
+     1.36962049e+00  1.98148592e+00  8.57468531e+00 -1.07500067e+01
+     6.21456091e+02  1.22949666e+00 -6.39024231e-01  9.39898795e+01
+     1.83911652e+00 -5.37025740e-03  5.15571100e+00  1.78652360e+02
+     3.18094432e-01  4.14138264e+00  3.75853270e+00  1.84234840e+01
+     6.90381845e-01  4.87974304e+00  1.51457317e+02  2.92684404e-01
+    -6.93413679e-06  3.22396971e+01]]]]
+start to storage data
+2024-10-30 11:48:48.520622: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/python/compat/v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:root:To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, TF_INTRA_OP_PARALLELISM_THREADS, and TF_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+WARNING:root:Environment variable KMP_BLOCKTIME is empty. Use the default value 0
+WARNING:root:Environment variable KMP_AFFINITY is empty. Use the default value granularity=fine,verbose,compact,1,0
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/importlib/__init__.py:169: UserWarning: The NumPy module was reloaded (imported a second time). This can in some cases result in small but subtle issues and is discouraged.
+  _bootstrap._exec(spec, module)
+OMP: Info #155: KMP_AFFINITY: Initial OS proc set respected: 18-20,37,39,40
+OMP: Info #217: KMP_AFFINITY: decoding x2APIC ids.
+OMP: Info #157: KMP_AFFINITY: 6 available OS procs
+OMP: Info #158: KMP_AFFINITY: Uniform topology
+OMP: Info #288: KMP_AFFINITY: topology layer "LL cache" is equivalent to "socket".
+OMP: Info #192: KMP_AFFINITY: 2 sockets x 3 cores/socket x 1 thread/core (6 total cores)
+OMP: Info #219: KMP_AFFINITY: OS proc to physical thread map:
+OMP: Info #172: KMP_AFFINITY: OS proc 18 maps to socket 0 core 18 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 19 maps to socket 0 core 19 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 20 maps to socket 0 core 20 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 37 maps to socket 1 core 5 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 39 maps to socket 1 core 7 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 40 maps to socket 1 core 8 thread 0 
+OMP: Info #255: KMP_AFFINITY: pid 44093 tid 44093 thread 0 bound to OS proc set 18
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/nequip/__init__.py:20: UserWarning: !! PyTorch version 1.13.1+cu117 found. Upstream issues in PyTorch versions 1.13.* and 2.* have been seen to cause unusual performance degredations on some CUDA systems that become worse over time; see https://github.com/mir-group/nequip/discussions/311. The best tested PyTorch version to use with CUDA devices is 1.11; while using other versions if you observe this problem, an unexpected lack of this problem, or other strange behavior, please post in the linked GitHub issue.
+  warnings.warn(
+[[ 3.25049485  1.37640701 -0.373389  ]
+ [ 2.10872562  1.26525779 -1.21059587]
+ [ 1.20629176  0.22484166 -0.98117175]
+ [ 1.4592418  -0.80263193 -0.07349691]
+ [ 2.51274445 -0.66342263  0.82261704]
+ [ 3.40142709  0.43232585  0.65450212]
+ [ 0.57365982 -1.96954972 -0.03441132]
+ [-0.59909447 -2.01028537 -0.0054719 ]
+ [-1.50436661 -0.86270436  0.13540846]
+ [-1.24188716  0.16936104  1.07424596]
+ [-2.13961648  1.21571449  1.19385557]
+ [-3.17363775  1.40609189  0.28201852]
+ [-3.3709479   0.43929245 -0.71157052]
+ [-2.49623373 -0.64413476 -0.78218474]
+ [-0.34018285  0.03613844  1.73988602]
+ [-2.66536597 -1.42521291 -1.40848298]
+ [-1.93813625  1.97520735  2.025612  ]
+ [-4.28869398  0.42116892 -1.47268475]
+ [-3.80958448  2.24393561  0.32620463]
+ [ 0.31261439 -0.04438403 -1.68916916]
+ [ 2.76584044 -1.44438952  1.62942248]
+ [ 1.8944932   2.22949034 -1.93000669]
+ [ 4.24565429  0.4090325   1.35385313]
+ [ 3.93129627  2.20985874 -0.36216772]]
+[6 6 6 6 6 6 7 7 6 6 6 6 6 6 1 1 1 1 1 1 1 1 1 1]
+(24, 42)
+(3000, 7)
+(3000, 4)
+(3000, 24, 3)
+origin process fin
+(3000, 24, 42)
+(3000, 24, 42)
+(1, 1, 42)
+(1, 1, 42)
+(3000, 4)
+(3000, 7)
+OMP: Info #255: KMP_AFFINITY: pid 44093 tid 9546 thread 1 bound to OS proc set 19
+OMP: Info #255: KMP_AFFINITY: pid 44093 tid 9547 thread 2 bound to OS proc set 20
+OMP: Info #255: KMP_AFFINITY: pid 44093 tid 9549 thread 4 bound to OS proc set 39
+OMP: Info #255: KMP_AFFINITY: pid 44093 tid 9548 thread 3 bound to OS proc set 37
+OMP: Info #255: KMP_AFFINITY: pid 44093 tid 9550 thread 5 bound to OS proc set 40

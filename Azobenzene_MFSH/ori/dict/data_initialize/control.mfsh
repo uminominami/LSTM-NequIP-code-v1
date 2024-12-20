@@ -1,0 +1,112 @@
+print("=========================================================")
+print("Multi-functional Surface Hopping Code")
+print("Version 0.1 with LSTM electronic propagator")
+print("Primitive Fortran90 code by TangDD on 12/26/2022 ")
+print("Transplant by ZZX on 03/21/2024 ")
+print("=========================================================")
+First part define simulation details.
+
+exec     --  QM software.  2-MNDO; 3 - MOLCAS;
+natom    --  Number of QM atom.
+nstates  --  Number of singlet states.
+start    --  Starting state. (Positive: S<input>, Negative: T<input>)
+time     --  Total simulation time, in PS.
+nstep    --  Total nuclear propagation step.
+nsubstep --  Total electronic propagation step.(default 200)
+restart  --  If you'd like to write a restart file. 0 - No(default); 1 - Yes.
+
+                  INPUT KEYWORDS BELOW
+----------------------------------------------------------
+&define
+exec= 2
+natom= 24
+nstates= 2
+start= 2
+time= 0.3000
+nstep= 3000
+nsubstep= 200
+restart= 0
+/
+==========================================================
+Second part, define approximation details.
+
+hamiltonian_type  --  Type of Electronic Hamiltonian (\hat{H} used in propagating i\hbar|\psi>=\hat{H}|\psi>):
+                      1 - Regular adiabatic(default);
+
+do_decoherence    --  Type of Decoherence methods:
+                      1 - Skip it;
+
+do_revelocity     --  Method of velocity scaling after surface hopping:
+                      1 - Energy Conservation(E+);
+
+do_reflect        --  Whether to reflect momentum after frustrated hopping:
+                      1 - Skip it;
+
+do_phase          --  Whether to follow NAC phase.
+                      2 - Do it(recommended).
+
+do_ml             --  Whether to do machine learning.
+                      1 - Off.
+					  2 - Long-Short Term Memory RNN as Integrater. (LSTM-E)
+
+do_dp             --  Whether to use Deepmd.
+                      1 - Off.
+					  2 - coord as input while potential and force as outputs 
+
+                  INPUT KEYWORDS BELOW
+----------------------------------------------------------
+&approx
+hamiltonian_type= 1
+do_decoherence= 1
+do_revelocity= 1
+do_reflect= 1
+do_phase= 2
+do_ml= 1
+do_dp= 1
+/
+==========================================================
+Third part, parameters for approximation.
+
+deco_para   --  Parameter used in calculation of decoherence rate.
+                Recommended value:
+                EBD : 0.1 (Hartree)
+                FEB : Positive, Negative
+
+
+                  INPUT KEYWORDS BELOW
+----------------------------------------------------------
+&deco_parameters
+deco_para=-1
+/
+==========================================================
+Fourth part, parameters for LSTM.
+
+lstm_nstep: Number of previous steps.
+
+01 - rho_11,
+02 - Real(rho_12),
+03 - Imag(rho_12).
+04 - rho_22,
+05 - current_phase
+06 - f(E1-E2)
+07 - g(E1-E2)
+
+                  INPUT KEYWORDS BELOW
+----------------------------------------------------------
+&lstm_option
+lstm_nstep=32,
+
+&lstm_stand
+lstm_param( 1, :)=  0.5 ,  1.0
+lstm_param( 2, :)=  0.0 ,  1.0
+lstm_param( 3, :)=  0.0 ,  1.0
+lstm_param( 4, :)=  0.5 ,  1.0
+lstm_param( 5, :)=  1.0 ,  1.0
+lstm_param( 6, :)=  -93.88942576,  1.0
+lstm_param( 7, :)=  -93.88942576,  1.0
+lstm_param( 8, :)=  1.0,  1.0
+lstm_param( 9, :)=  1.0,  1.0
+
+/
+
+==========================================================

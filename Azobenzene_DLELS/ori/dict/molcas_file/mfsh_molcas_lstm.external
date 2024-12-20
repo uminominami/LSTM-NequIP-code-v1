@@ -1,0 +1,57 @@
+#!/bin/bash
+
+export Project=omc
+export WorkDir=`pwd`/$Project
+export MOLCAS_NPROCS=1
+
+export MOLCAS=/public23/home/sc60217/packages/OpenMolcas_20240418/build
+export MOLCASMEM=80000MB
+export MOLCASDISK=160000MB
+export MOLCAS_MOLDEN=ON
+export CPUS=1
+export HDF5_DISABLE_VERSION_CHECK=1
+
+#source ~/BIN/openmolcas.rc
+
+#if [ ! -d $WorkDir ];then
+#	mkdir $WorkDir
+#fi
+
+rm -rf $WorkDir && mkdir $WorkDir
+rm -rf GRADIENT
+rm -rf ENERGY
+rm -rf NACM.SS
+
+if [ -f $Project.RasOrb ];then
+	cp $Project.RasOrb $WorkDir
+fi
+
+cp MOLCAS.XYZ            $WorkDir/
+cp $Project.in           $WorkDir/
+cp $Project"_first.in"     $WorkDir/
+
+cd $WorkDir
+
+if [ -f $Project.RasOrb ];then
+	pymolcas $Project.in -oe $Project.out -b 1
+else
+	pymolcas $Project"_first.in" -oe $Project.out -b 1
+fi
+MolcasSuccess=`grep -c "rc=_RC_NOT_CONVERGED_" $Project.out`
+if [ $MolcasSuccess -eq 1 ];then
+	cp ../omc.RasOrb.origin ./omc.RasOrb
+	pymolcas $Project.in -oe $Project.out -b 1
+fi
+
+cd ../
+cp $WorkDir/$Project.out                     ./
+cp $WorkDir/$Project.RasOrb                  ./
+cp $WorkDir/$Project.rasscf.molden           ./
+#cp $WorkDir/$Project.RasOrb                  $ProjDir/backup/$Project.RasOrb
+#cp $WorkDir/$Project.rasscf.molden           $ProjDir/backup/$Project.rasscf.molden
+
+awk -f getinfo.awk -v NS=2 -v NT=0 -v NAtoms=5 $Project.out
+
+sed -i '4,5d' ENERGY
+sed -i '7,8d' ENERGY
+
