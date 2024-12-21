@@ -1,0 +1,28 @@
+>>> Export MOLCAS_REDUCE_PRT=NO
+
+&GATEWAY
+ Title = MFSH
+ coord = MOLCAS.XYZ
+ basis = 6-31G*
+
+&SEWARD
+
+&SCF
+
+&RASSCF
+ nactel   = 2 0 0
+ ras2     = 2
+ inactive = 7
+ symmetry = 1
+ spin     = 1
+ ciroot   = 2 2 1
+
+&ALASKA
+ root = 1
+ 
+&ALASKA
+ root = 2
+
+&ALASKA
+ NAC = 1 2
+ NOCSF

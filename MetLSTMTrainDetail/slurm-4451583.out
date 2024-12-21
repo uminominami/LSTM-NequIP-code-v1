@@ -1,0 +1,91 @@
+2024-10-23 12:31:51.428865: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/python/compat/v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:root:To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, TF_INTRA_OP_PARALLELISM_THREADS, and TF_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+WARNING:root:Environment variable KMP_BLOCKTIME is empty. Use the default value 0
+WARNING:root:Environment variable KMP_AFFINITY is empty. Use the default value granularity=fine,verbose,compact,1,0
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/importlib/__init__.py:169: UserWarning: The NumPy module was reloaded (imported a second time). This can in some cases result in small but subtle issues and is discouraged.
+  _bootstrap._exec(spec, module)
+OMP: Info #155: KMP_AFFINITY: Initial OS proc set respected: 48,49
+OMP: Info #217: KMP_AFFINITY: decoding x2APIC ids.
+OMP: Info #157: KMP_AFFINITY: 2 available OS procs
+OMP: Info #158: KMP_AFFINITY: Uniform topology
+OMP: Info #288: KMP_AFFINITY: topology layer "LL cache" is equivalent to "socket".
+OMP: Info #192: KMP_AFFINITY: 1 socket x 2 cores/socket x 1 thread/core (2 total cores)
+OMP: Info #219: KMP_AFFINITY: OS proc to physical thread map:
+OMP: Info #172: KMP_AFFINITY: OS proc 48 maps to socket 1 core 16 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 49 maps to socket 1 core 17 thread 0 
+OMP: Info #255: KMP_AFFINITY: pid 52460 tid 52460 thread 0 bound to OS proc set 48
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/nequip/__init__.py:20: UserWarning: !! PyTorch version 1.13.1+cu117 found. Upstream issues in PyTorch versions 1.13.* and 2.* have been seen to cause unusual performance degredations on some CUDA systems that become worse over time; see https://github.com/mir-group/nequip/discussions/311. The best tested PyTorch version to use with CUDA devices is 1.11; while using other versions if you observe this problem, an unexpected lack of this problem, or other strange behavior, please post in the linked GitHub issue.
+  warnings.warn(
+(5, 42)
+OMP: Info #255: KMP_AFFINITY: pid 52460 tid 52907 thread 1 bound to OS proc set 49
+(15872, 32, 7)
+(15872, 4)
+(15872, 32, 5, 4)
+origin process fin
+(15872, 32, 5, 42)
+(15872, 32, 5, 42)
+(1, 1, 1, 42)
+[[[[1.69964266e+00 1.99658271e+00 2.79646699e+02 6.02852023e-01
+    2.15597767e-01 5.67076719e+01 4.83521300e-01 8.23416221e-01
+    8.43540379e+00 1.16927045e+02 1.80252848e-01 0.00000000e+00
+    4.55949208e-01 2.34232860e+01 3.72564199e-01 1.00525968e+00
+    7.45292805e+00 1.03308493e+02 1.38662723e-01 8.71709694e-01
+    1.06045504e+00 1.66828157e+01 2.54449766e-01 3.52704623e+00
+    4.88900239e+01 8.11584350e-02 0.00000000e+00 1.03238503e+01
+    1.73746072e-01 2.78074625e+00 2.78074625e+00 3.85452137e+01
+    6.26935756e-02 0.00000000e+00 0.00000000e+00 7.92429269e+00
+    2.54449766e-01 3.52704623e+00 4.88900239e+01 8.11584351e-02
+    0.00000000e+00 1.03238503e+01]]]]
+(1, 1, 1, 42)
+[[[[ 2.29004526e+00  3.17433950e+01  4.40010135e+02  2.85850250e-10
+    -1.09345758e-10  1.70114945e-02  7.63348323e-01  1.05811300e+01
+     1.05811364e+01  1.46670042e+02  8.95872111e-11  8.24134345e-08
+     8.14062722e-08  5.61095224e-03  7.63348563e-01  1.05811305e+01
+     1.05811371e+01  1.46670049e+02  8.01528103e-11  5.13394949e-08
+     5.07043584e-08  5.11479174e-03  2.54449766e-01  3.52704623e+00
+     4.88900239e+01  3.85461329e-11  0.00000000e+00  2.48086262e-03
+     2.54449765e-01  3.52704623e+00  3.52704623e+00  4.88900238e+01
+     3.66860272e-11  4.81563162e-09  4.80791000e-09  2.36673734e-03
+     2.54449766e-01  3.52704623e+00  4.88900239e+01  3.70431301e-11
+     0.00000000e+00  2.39318824e-03]]]]
+start to storage data
+2024-10-23 13:15:59.773197: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From /public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/tensorflow/python/compat/v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:root:To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, TF_INTRA_OP_PARALLELISM_THREADS, and TF_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+WARNING:root:Environment variable KMP_BLOCKTIME is empty. Use the default value 0
+WARNING:root:Environment variable KMP_AFFINITY is empty. Use the default value granularity=fine,verbose,compact,1,0
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/importlib/__init__.py:169: UserWarning: The NumPy module was reloaded (imported a second time). This can in some cases result in small but subtle issues and is discouraged.
+  _bootstrap._exec(spec, module)
+OMP: Info #155: KMP_AFFINITY: Initial OS proc set respected: 48,49
+OMP: Info #217: KMP_AFFINITY: decoding x2APIC ids.
+OMP: Info #157: KMP_AFFINITY: 2 available OS procs
+OMP: Info #158: KMP_AFFINITY: Uniform topology
+OMP: Info #288: KMP_AFFINITY: topology layer "LL cache" is equivalent to "socket".
+OMP: Info #192: KMP_AFFINITY: 1 socket x 2 cores/socket x 1 thread/core (2 total cores)
+OMP: Info #219: KMP_AFFINITY: OS proc to physical thread map:
+OMP: Info #172: KMP_AFFINITY: OS proc 48 maps to socket 1 core 16 thread 0 
+OMP: Info #172: KMP_AFFINITY: OS proc 49 maps to socket 1 core 17 thread 0 
+OMP: Info #255: KMP_AFFINITY: pid 24791 tid 24791 thread 0 bound to OS proc set 48
+/public23/home/sc60217/.conda/envs/py38/lib/python3.8/site-packages/nequip/__init__.py:20: UserWarning: !! PyTorch version 1.13.1+cu117 found. Upstream issues in PyTorch versions 1.13.* and 2.* have been seen to cause unusual performance degredations on some CUDA systems that become worse over time; see https://github.com/mir-group/nequip/discussions/311. The best tested PyTorch version to use with CUDA devices is 1.11; while using other versions if you observe this problem, an unexpected lack of this problem, or other strange behavior, please post in the linked GitHub issue.
+  warnings.warn(
+[[ 0.049798 -0.576272  0.      ]
+ [ 0.049798  0.710988  0.      ]
+ [-0.87675  -1.151844  0.      ]
+ [ 0.969183 -1.154639  0.      ]
+ [-0.690013  1.498185  0.      ]]
+[6 6 1 1 1]
+(5, 42)
+(4000, 5, 42)
+(4000, 5, 42)
+(1, 1, 42)
+(1, 1, 42)
+(4000, 4)
+(4000, 7)
+OMP: Info #255: KMP_AFFINITY: pid 24791 tid 25145 thread 1 bound to OS proc set 49

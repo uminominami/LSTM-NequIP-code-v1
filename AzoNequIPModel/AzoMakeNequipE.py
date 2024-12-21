@@ -13,7 +13,7 @@ symbols = ['C', 'C', 'C', 'C', 'C', 'C', 'N', 'N', 'C', 'C', 'C', 'C', 'C', 'C',
 
 NequIPmodelS0 = torch.jit.load("./deployed_modelS0.pth")
 NequIPmodelS1 = torch.jit.load("./deployed_modelS1.pth")
-Azodata = np.load("./test/AzobenzeneS0-train.npz")
+Azodata = np.load("./test/AzobenzeneS0-test.npz")
 Energynpy = Azodata['E']
 coordnpy = Azodata['R']
 
